@@ -482,7 +482,8 @@ export function createOfferPageGraph(config: {
     })
   );
 
-  schemas.push({
+  // Product + Offer bez ceny = błąd "Missing field price" w Merchant listings / Product snippets
+  if (config.price) schemas.push({
     "@type": "Product",
     "@id": `${config.serviceUrl}#product`,
     name: config.serviceName,
