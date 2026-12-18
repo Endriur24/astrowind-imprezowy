@@ -17,7 +17,7 @@ const faqData = [
   },
   {
     question: 'Ile kosztuje mobilne studio fotograficzne?',
-    answer: 'Pakiet Mini kosztuje <strong>od 1500 zł brutto za 2 godziny</strong>, Standard <strong>od 2400 zł brutto za 4 godziny</strong>, a Premium <strong>od 3400 zł brutto za 6 godzin</strong>. To oferta mobilnego studia z fotografem i operatorem druku. Ostateczna wycena zależy od lokalizacji, liczby gości, czasu pracy i personalizacji. Podaj datę oraz miejsce wydarzenia — przygotujemy ofertę.',
+    answer: 'Mobilne studio z fotografem, operatorem druku, oświetleniem studyjnym i wydrukami na miejscu realizujemy <strong>od 3 500 zł brutto</strong>. Każdą wycenę przygotowujemy indywidualnie — zależy od czasu pracy, liczby gości, lokalizacji, formatu wydruków i personalizacji. Podaj datę oraz miejsce wydarzenia — odpowiemy z ofertą.',
   },
   {
     question: 'Czy mobilne studio fotograficzne sprawdzi się zamiast fotobudki na wesele?',
@@ -45,7 +45,7 @@ const faqData = [
   },
   {
     question: 'Czy mogę otrzymać zdjęcia w formacie do Instagram Stories?',
-    answer: 'Tak. Możemy również dostarczyć gotowy wariant dopasowany do proporcji publikacji w social media, na przykład <strong>Instagram Stories</strong>. Dostępność takiej wersji i jej oprawę ustalamy przy zamówieniu.',
+    answer: 'Tak. Z tego samego ujęcia, z którego drukujemy odbitkę, przygotowujemy pionowy wariant <strong>1080 × 1920 px (9:16)</strong> z podpisem wydarzenia, gotowy do <strong>Instagram Stories</strong>. Gość pobiera go przez kod QR i publikuje bez kadrowania. Oprawę tej wersji ustalamy przy zamówieniu.',
   },
   {
     question: 'Czy mobilne studio zastępuje reportaż z imprezy?',
@@ -59,6 +59,18 @@ const faqData = [
     question: 'Czy można dopasować zdjęcia do wesela lub wydarzenia firmowego?',
     answer: 'Tak, ustalamy tło i oprawę zdjęć odpowiednią do wydarzenia. Standard obejmuje personalizowaną ramkę lub tło, a Premium pełną personalizację oraz wybraną galerię dla organizatora. Zakres projektu potwierdzamy przed realizacją.',
   },
+  {
+    question: 'Czy da się zmienić tło zdjęć bez stawiania nowej ścianki?',
+    answer: 'Tak. Oprogramowanie stanowiska oddziela osobę od tła na miejscu, więc za gośćmi możemy podstawić grafikę, kolor przewodni imprezy albo zabarwić istniejące tło z zachowaniem jego szczegółów. Efekt sprawdzamy na próbnym portrecie przed startem sesji.',
+  },
+  {
+    question: 'Czy gość może dostać dodatkowy wydruk później?',
+    answer: 'Tak, podczas imprezy. Gotowe zdjęcia zostają w archiwum stanowiska, więc dodrukowujemy ten sam projekt bez ponownego fotografowania, np. drugi egzemplarz dla babci albo do księgi gości.',
+  },
+  {
+    question: 'Ile trwa wydruk jednego zdjęcia?',
+    answer: 'Druk jednego zdjęcia trwa 9–15 sekund, a przy formacie 10×15 cm jedno stanowisko wydaje ok. 70 odbitek na godzinę. W praktyce tempo zależy od liczby osób w kadrze i kolejki.',
+  },
 ];
 
 const faqSchemaItems = faqData.map((q) => ({ name: q.question, acceptedAnswer: { text: q.answer } }));
@@ -69,8 +81,6 @@ const schema = createOfferPageGraph({
     'Mobilne studio fotograficzne na wesele i imprezy w Krakowie. Zdjęcia cyfrowe 1:1 — prosto do gościa, bez wspólnej galerii dla wszystkich. Wydruk na miejscu.',
   serviceUrl: `${siteUrl}/oferta/mobilne-studio-fotograficzne`,
   serviceImage: new URL(studioCover.src, siteUrl).href,
-  price: '1500',
-  unitText: 'pakiet Mini, 2 godziny; cena brutto od',
   priceCurrency: 'PLN',
   faqItems: faqSchemaItems,
   breadcrumbItems: [
@@ -84,7 +94,7 @@ const metadata = {
   ignoreTitleTemplate: true,
   title: 'Mobilne studio fotograficzne Kraków | Wesele i eventy',
   description:
-    'Mobilne studio fotograficzne na wesele i eventy. Fotograf, oświetlenie studyjne i wydruki na miejscu. Od 1500 zł brutto za 2 godziny. Kraków i cała Polska.',
+    'Mobilne studio fotograficzne na wesele i eventy. Fotograf, oświetlenie studyjne i wydruki na miejscu. Wycena indywidualna. Kraków i cała Polska.',
   canonical: 'https://imprezowyfotograf.pl/oferta/mobilne-studio-fotograficzne',
   openGraph: {
     url: 'https://imprezowyfotograf.pl/oferta/mobilne-studio-fotograficzne',
@@ -92,7 +102,7 @@ const metadata = {
     type: 'website',
     title: 'Mobilne studio fotograficzne Kraków | Wesele i eventy',
     description:
-      'Portrety gości, fotograf i operator druku, światło studyjne oraz zdjęcia przez QR. Sprawdź pakiety mobilnego studia na wesele i eventy od 1500 zł brutto.',
+      'Portrety gości, fotograf i operator druku, światło studyjne oraz zdjęcia przez QR. Zapytaj o wycenę mobilnego studia na wesele i eventy.',
     images: [
       {
         url: studioCover,
@@ -125,7 +135,7 @@ const metadata = {
       },
       {
         variant: 'secondary',
-        text: 'Zobacz cennik studia',
+        text: 'Cena i wycena',
         href: '#cennik-studio',
       },
     ]}
@@ -134,13 +144,14 @@ const metadata = {
 
     <Fragment slot="subtitle">
       Portrety Twoich gości przy profesjonalnym oświetleniu studyjnym, wydruki na miejscu i zdjęcia cyfrowe przez QR.
-      Fotograf i operator druku zadbają o sesję oraz pamiątki. <strong>Od 1500 zł brutto za 2 godziny</strong>.
+      Fotograf i operator druku zadbają o sesję oraz pamiątki.
       Kraków, Małopolska i dojazd na wydarzenia w całej Polsce.
     </Fragment>
   </Hero>
 
   <nav aria-label="Na tej stronie" class="container px-4 mx-auto py-6 flex flex-wrap justify-center gap-4 text-teal-700 dark:text-teal-400">
-    <a href="#cennik-studio" class="underline">Cennik</a>
+    <a href="#cennik-studio" class="underline">Cena</a>
+    <a href="#film-z-balu" class="underline">Film z realizacji</a>
     <a href="#gallery-offers-studio-na-impreze" class="underline">Przykładowe zdjęcia</a>
     <a href="#formaty-wydrukow" class="underline">Formaty wydruków</a>
     <a href="#studio-na-wesele" class="underline">Studio na wesele</a>
@@ -158,110 +169,40 @@ const metadata = {
 
   <!-- Pricing -->
   <section id="cennik-studio" class="py-16 bg-gray-50 dark:bg-gray-800 scroll-mt-24">
-    <div class="container px-4 mx-auto">
-      <h2 class="text-3xl font-bold text-gray-900 dark:text-white mb-4 text-center">Mobilne studio fotograficzne — cena i pakiety</h2>
-      <p class="text-gray-600 dark:text-gray-400 text-center max-w-2xl mx-auto mb-12">
-        Wynajem mobilnego studia z fotografem, operatorem druku i oświetleniem studyjnym kosztuje od 1500 zł brutto za 2 godziny.
-        Standardowe wydruki <strong>10×15 cm są uwzględnione w wycenie</strong>, a zdjęcia cyfrowe goście odbierają przez indywidualne linki.
-        Dostępne są również wydruki 15×20 cm, paski 5×15 cm i warianty do social media — zakres ustalamy przy zamówieniu.
-        Wszystkie podane ceny są kwotami brutto. Dokładną wycenę dopasowujemy do lokalizacji, czasu pracy, liczby gości i personalizacji.
+    <div class="container px-4 mx-auto max-w-3xl">
+      <h2 class="text-3xl font-bold text-gray-900 dark:text-white mb-4 text-center">Mobilne studio fotograficzne — cena</h2>
+      <p class="text-3xl font-bold text-teal-600 dark:text-teal-400 mb-6 text-center">od 3 500 zł brutto</p>
+      <p class="text-gray-600 dark:text-gray-400 text-center mb-10">
+        Każdą realizację wyceniamy indywidualnie. Podaj datę, miejsce i przybliżoną liczbę gości — odpowiemy z ofertą dopasowaną do Twojej imprezy.
       </p>
-
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-10">
         <div class="bg-white dark:bg-gray-900 rounded-lg p-8 border border-gray-200 dark:border-gray-700">
-          <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-2">Mini</h3>
-          <p class="text-3xl font-bold text-teal-600 dark:text-teal-400 mb-4">od 1500 zł brutto</p>
-          <p class="text-gray-600 dark:text-gray-400 mb-6">Kameralna impreza · 2 godziny</p>
-          <ul class="space-y-2 mb-6">
-            <li class="flex items-center text-gray-600 dark:text-gray-400">
-              <svg class="w-4 h-4 text-teal-500 mr-2" fill="currentColor" viewBox="0 0 20 20">
-                <path
-                  fill-rule="evenodd"
-                  d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
-                  clip-rule="evenodd"></path>
-              </svg>
-              2 godziny pracy studia
-            </li>
-            <li class="flex items-center text-gray-600 dark:text-gray-400">
-              <svg class="w-4 h-4 text-teal-500 mr-2" fill="currentColor" viewBox="0 0 20 20">
-                <path
-                  fill-rule="evenodd"
-                  d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
-                  clip-rule="evenodd"></path>
-              </svg>
-              Wydruki + prywatny link 1:1 do każdego zdjęcia
-            </li>
+          <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-4">W cenie zawsze</h3>
+          <ul class="space-y-2 text-gray-600 dark:text-gray-400 list-disc pl-5">
+            <li>fotograf i operator druku</li>
+            <li>oświetlenie studyjne i tło</li>
+            <li>wydruki 10×15 cm na miejscu</li>
+            <li>zdjęcia cyfrowe przez prywatny link lub QR — każdy gość dostaje tylko swoje</li>
+            <li>ramka lub znak wodny z motywem imprezy</li>
           </ul>
-          <a href="#formularz-studio-fotograficzne" class="btn-secondary w-full block text-center">Zapytaj o termin</a>
         </div>
-
-        <div class="bg-teal-600 text-white rounded-lg p-8 border-2 border-teal-600 relative">
-          <div
-            class="absolute -top-3 left-1/2 transform -translate-x-1/2 bg-teal-600 text-white px-3 py-1 text-sm rounded-full"
-          >
-            Najpopularniejszy
-          </div>
-          <h3 class="text-xl font-bold mb-2">Standard</h3>
-          <p class="text-3xl font-bold mb-4">od 2400 zł brutto</p>
-          <p class="mb-6 opacity-90">Wesele lub większa impreza · 4 godziny</p>
-          <ul class="space-y-2 mb-6">
-            <li class="flex items-center">
-              <svg class="w-4 h-4 text-white mr-2" fill="currentColor" viewBox="0 0 20 20">
-                <path
-                  fill-rule="evenodd"
-                  d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
-                  clip-rule="evenodd"></path>
-              </svg>
-              4 godziny pracy studia
-            </li>
-            <li class="flex items-center">
-              <svg class="w-4 h-4 text-white mr-2" fill="currentColor" viewBox="0 0 20 20">
-                <path
-                  fill-rule="evenodd"
-                  d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
-                  clip-rule="evenodd"></path>
-              </svg>
-              Personalizowana ramka/tło pod charakter imprezy
-            </li>
-            <li class="flex items-center">
-              <svg class="w-4 h-4 text-white mr-2" fill="currentColor" viewBox="0 0 20 20">
-                <path
-                  fill-rule="evenodd"
-                  d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
-                  clip-rule="evenodd"></path>
-              </svg>
-              Opcjonalna galeria hitów dla pary/solenizanta
-            </li>
-          </ul>
-          <a href="#formularz-studio-fotograficzne" class="btn-primary w-full block text-center">Zapytaj o termin</a>
-        </div>
-
         <div class="bg-white dark:bg-gray-900 rounded-lg p-8 border border-gray-200 dark:border-gray-700">
-          <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-2">Premium</h3>
-          <p class="text-3xl font-bold text-teal-600 dark:text-teal-400 mb-4">od 3400 zł brutto</p>
-          <p class="text-gray-600 dark:text-gray-400 mb-6">Pełna obsługa dużego wydarzenia · 6 godzin</p>
-          <ul class="space-y-2 mb-6">
-            <li class="flex items-center text-gray-600 dark:text-gray-400">
-              <svg class="w-4 h-4 text-teal-500 mr-2" fill="currentColor" viewBox="0 0 20 20">
-                <path
-                  fill-rule="evenodd"
-                  d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
-                  clip-rule="evenodd"></path>
-              </svg>
-              6 godzin pracy studia
-            </li>
-            <li class="flex items-center text-gray-600 dark:text-gray-400">
-              <svg class="w-4 h-4 text-teal-500 mr-2" fill="currentColor" viewBox="0 0 20 20">
-                <path
-                  fill-rule="evenodd"
-                  d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
-                  clip-rule="evenodd"></path>
-              </svg>
-              Pełna personalizacja tła i ramki + galeria hitów w cenie
-            </li>
+          <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-4">Od czego zależy wycena</h3>
+          <ul class="space-y-2 text-gray-600 dark:text-gray-400 list-disc pl-5">
+            <li>czas pracy studia i liczba gości</li>
+            <li>lokalizacja i dojazd</li>
+            <li>format wydruków: 15×20 cm, paski 5×15 cm, kolaże</li>
+            <li>personalizacja: podmiana tła, własna ramka, Stories</li>
+            <li>połączenie z reportażem z imprezy</li>
           </ul>
-          <a href="#formularz-studio-fotograficzne" class="btn-secondary w-full block text-center">Zapytaj o termin</a>
         </div>
+      </div>
+      <div class="text-center">
+        <a href="#formularz-studio-fotograficzne" class="btn-primary inline-block">Zapytaj o wycenę</a>
+        <p class="text-sm text-gray-500 dark:text-gray-400 mt-6">
+          Organizujesz wydarzenie firmowe, targi lub galę? Zobacz ofertę dla firm na
+          <a href="https://pineaddle.com/oferta/mobilne-studio-fotograficzne" class="underline">pineaddle.com</a>.
+        </p>
       </div>
     </div>
   </section>
@@ -373,8 +314,18 @@ const metadata = {
           },
           {
             title: 'Personalizacja tła i ramki',
-            description: 'Dopasowanie scenerii i oprawy zdjęcia do charakteru wydarzenia.',
+            description: 'Dopasowanie scenerii i oprawy zdjęcia do charakteru wydarzenia. Tło możemy też podmienić cyfrowo, bez stawiania nowej ścianki.',
             icon: 'tabler:palette',
+          },
+          {
+            title: 'Paski i kolaże z kilku ujęć',
+            description: 'Z jednej minisesji powstaje pasek dla gości i większy kolaż, np. dla pary młodej albo solenizanta.',
+            icon: 'tabler:layout-grid',
+          },
+          {
+            title: 'Dodruk w każdej chwili imprezy',
+            description: 'Zdjęcia zostają w archiwum stanowiska, więc drugi egzemplarz drukujemy bez ponownej sesji.',
+            icon: 'tabler:copy',
           },
         ]}
       />
@@ -401,8 +352,9 @@ const metadata = {
       </div>
       <div class="mt-8 rounded-lg border border-teal-600 p-6">
         <p class="text-sm font-semibold text-teal-700 dark:text-teal-400 mb-2">Nowość</p>
-        <h3 class="text-2xl font-bold text-gray-900 dark:text-white mb-3">Gotowy wariant do social media, także Instagram Stories</h3>
-        <p class="text-gray-600 dark:text-gray-400">Możemy dostarczyć również kompozycję dopasowaną do proporcji publikacji w social media — na przykład relacji na Instagramie. Otrzymujesz gotowy wariant do udostępnienia. Powiedz nam przy zamówieniu, do jakiej publikacji mamy go przygotować.</p>
+        <h3 class="text-2xl font-bold text-gray-900 dark:text-white mb-3">Jedno zdjęcie: odbitka do ręki i gotowe Story na telefon</h3>
+        <p class="text-gray-600 dark:text-gray-400 mb-3">Z tego samego ujęcia przygotowujemy naraz odbitkę z ramką i pionową wersję <strong>1080 × 1920 px (9:16)</strong> z podpisem wydarzenia. Gość skanuje kod QR, pobiera Story i wrzuca je na Instagram bez kadrowania i dorabiania napisów.</p>
+        <p class="text-gray-600 dark:text-gray-400">Zdjęcie trafia do linku gościa od ok. 1 sekundy po zrobieniu przy prostej obróbce do ok. 20 sekund, gdy podmieniamy tło i dodajemy ramkę lub znak wodny. Oprawę wersji do social media ustalamy przy zamówieniu.</p>
       </div>
     </div>
   </section>
@@ -443,9 +395,9 @@ const metadata = {
           >
             <span class="text-xl font-bold text-teal-600 dark:text-teal-400">3</span>
           </div>
-          <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-2">Wydruk w kilka minut</h3>
+          <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-2">Wydruk od ręki</h3>
           <p class="text-gray-600 dark:text-gray-400">
-            Gość dostaje odbitkę do ręki jeszcze na imprezie — nie musi na nią czekać do następnego dnia.
+            Druk jednego zdjęcia trwa 9–15 sekund, więc gość odbiera odbitkę przy stanowisku, a nie następnego dnia.
           </p>
         </div>
 
@@ -518,18 +470,26 @@ const metadata = {
   <section class="py-12 bg-gray-50 dark:bg-gray-800">
     <div class="container px-4 mx-auto max-w-4xl">
       <h2 class="text-3xl font-bold text-gray-900 dark:text-white mb-6">Mobilne studio fotograficzne a fotobudka — co wybrać?</h2>
-      <p class="text-gray-600 dark:text-gray-400 mb-6">Jeśli szukasz alternatywy dla fotobudki, porównaj sposób pracy i efekt zdjęć. W naszym mobilnym studiu sesję prowadzi fotograf, który dobiera światło i pomaga w pozowaniu. Fotobudki różnią się wyposażeniem oraz zakresem obsługi — warto sprawdzić konkretną ofertę.</p>
-      <div class="overflow-x-auto">
-        <table class="w-full text-left text-gray-700 dark:text-gray-300">
-          <caption class="sr-only">Co otrzymujesz w mobilnym studiu Imprezowy Fotograf</caption>
-          <thead><tr class="border-b border-gray-300 dark:border-gray-600"><th scope="col" class="p-3">Element usługi</th><th scope="col" class="p-3">Nasze mobilne studio</th></tr></thead>
-          <tbody>
-            <tr class="border-b border-gray-300 dark:border-gray-600"><th scope="row" class="p-3">Sesja</th><td class="p-3">Portrety indywidualne, par i małych grup prowadzone przez fotografa</td></tr>
-            <tr class="border-b border-gray-300 dark:border-gray-600"><th scope="row" class="p-3">Światło i tło</th><td class="p-3">Profesjonalne oświetlenie studyjne i sceneria uzgodniona przed imprezą</td></tr>
-            <tr class="border-b border-gray-300 dark:border-gray-600"><th scope="row" class="p-3">Pamiątki dla gości</th><td class="p-3">Wydruki na miejscu przygotowywane przez operatora druku</td></tr>
-            <tr><th scope="row" class="p-3">Zdjęcia cyfrowe</th><td class="p-3">Indywidualne linki przez QR, bez instalowania aplikacji</td></tr>
-          </tbody>
-        </table>
+      <p class="text-gray-600 dark:text-gray-400 text-lg leading-relaxed mb-8">Fotobudka to automat: goście sami robią sobie zdjęcia, ile chcą, przez cały wieczór. W mobilnym studiu zdjęcie robi fotograf — ustawia światło i kadr, pomaga w pozowaniu i wybiera najlepsze ujęcie do druku. Mniej zdjęć, ale takich, które goście chcą zatrzymać.</p>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div class="bg-white dark:bg-gray-900 rounded-lg p-8 border border-gray-200 dark:border-gray-700">
+          <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-4">Wybierz fotobudkę, jeśli</h3>
+          <ul class="space-y-2 text-gray-600 dark:text-gray-400 list-disc pl-5">
+            <li>liczy się przede wszystkim zabawa z gadżetami i seria szybkich min</li>
+            <li>chcecie, żeby stanowisko działało bez przerwy do końca imprezy</li>
+            <li>jakość portretu nie jest priorytetem</li>
+            <li>budżet na atrakcję jest niewielki</li>
+          </ul>
+        </div>
+        <div class="bg-white dark:bg-gray-900 rounded-lg p-8 border border-gray-200 dark:border-gray-700">
+          <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-4">Wybierz mobilne studio, jeśli</h3>
+          <ul class="space-y-2 text-gray-600 dark:text-gray-400 list-disc pl-5">
+            <li>chcecie, żeby goście wyglądali dobrze — także ci, którzy nie lubią zdjęć</li>
+            <li>zależy Wam na portretach par, rodzin i grup, nie tylko selfie ze znajomymi</li>
+            <li>odbitka ma być pamiątką na lata: oświetlenie studyjne, ramka z motywem imprezy</li>
+            <li>goście mają dostać też wersję cyfrową i pionową Story — każdy tylko swoje zdjęcia</li>
+          </ul>
+        </div>
       </div>
     </div>
   </section>
@@ -538,7 +498,7 @@ const metadata = {
     <div class="container px-4 mx-auto max-w-4xl space-y-10">
       <div id="studio-na-wesele" class="scroll-mt-24">
         <h2 class="text-3xl font-bold text-gray-900 dark:text-white mb-4">Mobilne studio fotograficzne na wesele</h2>
-        <p class="text-gray-600 dark:text-gray-400 text-lg leading-relaxed">Zaproście gości na portrety w parach, z rodziną lub przyjaciółmi. Fotograf pomaga w ustawieniu do zdjęcia, a odbitka staje się pamiątką zabieraną do domu. Godziny sesji ustalamy z Wami tak, aby pasowały do planu wesela, posiłków i zabawy. Personalizowana ramka może nawiązywać do oprawy przyjęcia.</p>
+        <p class="text-gray-600 dark:text-gray-400 text-lg leading-relaxed">Zaproście gości na portrety w parach, z rodziną lub przyjaciółmi. Fotograf pomaga w ustawieniu do zdjęcia, a odbitka staje się pamiątką zabieraną do domu. Godziny sesji ustalamy z Wami tak, aby pasowały do planu wesela, posiłków i zabawy. Personalizowana ramka może nawiązywać do oprawy przyjęcia. Z kilku ujęć goście dostają pasek, a dla Was możemy złożyć większy kolaż z najlepszych portretów.</p>
       </div>
       <div id="studio-na-event" class="scroll-mt-24">
         <h2 class="text-3xl font-bold text-gray-900 dark:text-white mb-4">Mobilne studio fotograficzne na event firmowy</h2>
@@ -592,6 +552,44 @@ const metadata = {
           },
         ]}
       />
+    </div>
+  </section>
+
+  <!-- Film z realizacji i wypowiedzi gości -->
+  <section id="film-z-balu" class="py-16 bg-gray-50 dark:bg-gray-800 scroll-mt-24">
+    <div class="container px-4 mx-auto">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center max-w-5xl mx-auto">
+        <div class="flex justify-center">
+          <video
+            src="/videos/mobilne-studio-bal-rolka.mp4"
+            poster="/videos/mobilne-studio-bal-rolka-poster.jpg"
+            controls
+            playsinline
+            preload="none"
+            width="360"
+            height="640"
+            class="w-full max-w-[360px] aspect-[9/16] rounded-xl shadow-2xl bg-gray-900"
+            aria-label="Film z mobilnego studia na balu: wydruk, kod QR i wypowiedzi gości"></video>
+        </div>
+        <div>
+          <h2 class="text-3xl font-bold text-gray-900 dark:text-white mb-6">Mobilne studio na balu — tak to wygląda na sali</h2>
+          <p class="text-gray-600 dark:text-gray-400 text-lg leading-relaxed mb-8">Krótki film z naszego stanowiska: zdjęcie, wydruk, kod QR i zdjęcie w telefonie. O studiu opowiadają sami goście.</p>
+          <div class="space-y-6">
+            <figure class="border-l-4 border-teal-600 pl-4">
+              <blockquote class="text-gray-700 dark:text-gray-300 italic">„Mega fajna pamiątka, szczególnie że ma ramkę z nazwą wydarzenia (…) i jest to tak naprawdę nawet ciekawsze niż fotobudka.”</blockquote>
+              <figcaption class="mt-2 text-sm text-gray-500 dark:text-gray-400">Uczestniczka balu, listopad 2025</figcaption>
+            </figure>
+            <figure class="border-l-4 border-teal-600 pl-4">
+              <blockquote class="text-gray-700 dark:text-gray-300 italic">„Fotograf niesamowicie profesjonalny, piękne zdjęcia. (…) Wyretuszuje to zdjęcie i da ci je fizycznie. Jest niesamowite.”</blockquote>
+              <figcaption class="mt-2 text-sm text-gray-500 dark:text-gray-400">Uczestnik balu, listopad 2025</figcaption>
+            </figure>
+            <figure class="border-l-4 border-teal-600 pl-4">
+              <blockquote class="text-gray-700 dark:text-gray-300 italic">„Jeżeli fota ci się nie podoba, (…) on ci pokazuje zdjęcie. Jest spoko? Jest spoko. Jak nie jest spoko, robimy jeszcze raz.”</blockquote>
+              <figcaption class="mt-2 text-sm text-gray-500 dark:text-gray-400">Uczestnik balu, listopad 2025</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
