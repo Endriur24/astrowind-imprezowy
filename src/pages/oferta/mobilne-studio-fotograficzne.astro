@@ -9,6 +9,8 @@ import OfferFaq from '~/components/offer/OfferFaq.astro';
 import { createOfferPageGraph, siteUrl } from '~/utils/schema';
 
 import studioCover from '~/assets/images/covers/studio_fotograficzne_cover.jpg';
+import stanowiskoSala from '~/assets/images/mobilne-studio-stanowisko-sala.jpg';
+import { Image } from 'astro:assets';
 
 const faqData = [
   {
@@ -507,6 +509,17 @@ const metadata = {
       <div id="organizacja-studia" class="scroll-mt-24">
         <h2 class="text-3xl font-bold text-gray-900 dark:text-white mb-4">Jak przygotować miejsce na mobilne studio?</h2>
         <p class="text-gray-600 dark:text-gray-400 text-lg leading-relaxed">Przed wydarzeniem uzgadniamy z salą miejsce na tło, lampy, stanowisko druku i kolejkę gości oraz dostęp do zasilania. Rozstawiamy sprzęt zwykle 30–45 minut przed sesją. Wymiary stanowiska i warunki montażu potwierdzamy dla wybranej lokalizacji. W zapytaniu podaj datę, adres, liczbę gości i planowany czas pracy — dobierzemy pakiet i ustalimy logistykę.</p>
+        <figure class="mt-8">
+          <Image
+            src={stanowiskoSala}
+            alt="Mobilne studio fotograficzne rozstawione w drewnianej sali bankietowej: białe tło, duża lampa studyjna nad miejscem do zdjęć i stanowisko druku z podglądem zdjęcia"
+            widths={[480, 800, 1200, 1600]}
+            sizes="(max-width: 768px) 100vw, 768px"
+            loading="lazy"
+            class="w-full h-auto rounded-lg"
+          />
+          <figcaption class="text-sm text-gray-500 dark:text-gray-400 mt-2 text-center">Tak wygląda stanowisko na sali: tło z oświetleniem studyjnym po prawej, obok stanowisko druku z podglądem zdjęć.</figcaption>
+        </figure>
       </div>
     </div>
   </section>
