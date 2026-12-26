@@ -121,12 +121,38 @@ const successId = `success-${formName}`;
 
 <script
   is:inline
-  src="https://challenges.cloudflare.com/turnstile/v0/api.js"
+  src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=renderTurnstile"
   async
   defer></script>
 
 <script>
+  type TurnstileWindow = Window & {
+    turnstile?: {
+      render: (el: HTMLElement, options: { sitekey?: string }) => void;
+      reset: (el: HTMLElement) => void;
+    };
+    renderTurnstile?: () => void;
+  };
+  const win = window as TurnstileWindow;
+
+  // api.js wykonuje się tylko raz, a ClientRouter podmienia stronę bez przeładowania,
+  // więc widget trzeba wyrenderować po każdej nawigacji.
+  const renderTurnstile = () => {
+    document.querySelectorAll<HTMLElement>(".cf-turnstile").forEach((el) => {
+      if (win.turnstile && !el.hasChildNodes()) {
+        win.turnstile.render(el, { sitekey: el.dataset.sitekey });
+      }
+    });
+  };
+  const resetTurnstile = (form: HTMLFormElement) => {
+    const el = form.querySelector<HTMLElement>(".cf-turnstile");
+    if (el?.hasChildNodes()) win.turnstile?.reset(el);
+  };
+  win.renderTurnstile = renderTurnstile;
+
   document.addEventListener("astro:page-load", () => {
+    renderTurnstile();
+
     const forms = document.querySelectorAll('form[action="/api/submit-form"]');
 
     forms.forEach((form) => {
@@ -186,8 +212,7 @@ const successId = `success-${formName}`;
         } finally {
           submitBtn.disabled = false;
           submitBtn.innerHTML = originalHTML;
-          const turnstile = (window as Window & { turnstile?: { reset: () => void } }).turnstile;
-          if (turnstile) turnstile.reset();
+          resetTurnstile(formEl);
         }
       });
     });
@@ -207,8 +232,7 @@ const successId = `success-${formName}`;
           form.classList.remove("hidden");
           successState.classList.add("hidden");
           form.reset();
-          const turnstile = (window as Window & { turnstile?: { reset: () => void } }).turnstile;
-          if (turnstile) turnstile.reset();
+          resetTurnstile(form);
         }
       });
     });

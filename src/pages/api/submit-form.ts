@@ -1,5 +1,6 @@
 import type { APIRoute } from 'astro';
 import { EmailMessage } from 'cloudflare:email';
+import { business } from '~/data/business';
 
 // Disable prerendering to ensure this endpoint is always rendered on-demand
 export const prerender = false;
@@ -55,7 +56,8 @@ export const POST: APIRoute = async ({ request, locals }) => {
     }
 
     // 3. PARSOWANIE DANYCH (Formatowanie do stylu Webflow)
-    const formName = formData.get('form_name')?.toString() || 'default_form';
+    // Bez znaków nowej linii, bo nazwa trafia do nagłówka Subject
+    const formName = formData.get('form_name')?.toString().replace(/[\r\n]+/g, ' ') || 'default_form';
     const dataObj: Record<string, string | boolean> = {};
     formData.forEach((value, key) => {
       if (key !== 'cf-turnstile-response' && key !== 'form_name') {
@@ -75,19 +77,25 @@ export const POST: APIRoute = async ({ request, locals }) => {
 
     // 4. ZAPIS DO BAZY D1 (Backup)
     if (db) {
-      console.log('Saving to D1 database...');
-      const dbResult = await db.prepare(
-        "INSERT INTO form_submissions (form_name, payload) VALUES (?, ?)"
-      )
-        .bind(formName, payloadString)
-        .run();
-      console.log('D1 save result:', dbResult.success);
+      try {
+        console.log('Saving to D1 database...');
+        const dbResult = await db.prepare(
+          "INSERT INTO form_submissions (form_name, payload) VALUES (?, ?)"
+        )
+          .bind(formName, payloadString)
+          .run();
+        console.log('D1 save result:', dbResult.success);
+      } catch (dbError) {
+        // Baza to tylko kopia - e-mail i tak musi wyjść
+        console.error('Failed to save to D1:', dbError);
+      }
     } else {
       console.warn("Brak połączenia z D1 - pomijam zapis.");
     }
 
     // 5. WYSYŁANIE E-MAILA Z POWIADOMIENIEM
     const sendEmail = locals.runtime.env.SEND_EMAIL;
+    let emailSent = false;
     if (sendEmail) {
       try {
         console.log('Sending email notification...');
@@ -100,11 +108,17 @@ export const POST: APIRoute = async ({ request, locals }) => {
           bodyText += `${key}: ${value}\r\n`;
         }
 
+        // Tylko prosty adres ASCII - wartość od użytkownika trafia do nagłówka
+        const replyTo = /^[\w.!#$%&'*+/=?^`{|}~-]+@[\w-]+(\.[\w-]+)+$/.test(String(dataObj.Email ?? ''))
+          ? `Reply-To: ${dataObj.Email}\r\n`
+          : '';
+
         // Ręczne składanie RAW email z wymuszonym kodowaniem UTF-8
         // Używamy Quoted-Printable (8bit), co zapobiega psuciu przez filtry
         const rawEmailString = 
 `From: "Imprezowy Fotograf - Formularz" <noreply@imprezowyfotograf.pl>\r\n` +
 `To: andrzej@pineaddle.com\r\n` +
+replyTo +
 `Subject: Nowe zgłoszenie: ${formName}\r\n` +
 `MIME-Version: 1.0\r\n` +
 `Content-Type: text/plain; charset=utf-8\r\n` +
@@ -120,13 +134,24 @@ export const POST: APIRoute = async ({ request, locals }) => {
         );
 
         await sendEmail.send(message);
+        emailSent = true;
         console.log('Email sent successfully');
       } catch (emailError) {
         console.error('Failed to send email:', emailError);
-        // Nie blokujemy odpowiedzi - email nie jest krytyczny
       }
     } else {
       console.warn("SEND_EMAIL binding not configured - skipping email notification");
+    }
+
+    // Bez e-maila nikt nie zobaczy zgłoszenia, więc klient musi wiedzieć, żeby zadzwonić
+    if (!emailSent) {
+      return new Response(JSON.stringify({
+        success: false,
+        message: `Nie udało się dostarczyć wiadomości. Zadzwoń do nas: ${business.telephone}`
+      }), {
+        status: 500,
+        headers: { 'Content-Type': 'application/json' }
+      });
     }
 
     // 6. SUKCES - ZWRACAMY ODPOWIEDŹ
