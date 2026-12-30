@@ -8,19 +8,19 @@ import OfferFaq from '~/components/offer/OfferFaq.astro';
 import { createOfferPageGraph, siteUrl } from '~/utils/schema';
 
 const faqData = [
-  { question: "Ile kosztuje fotograf na konferencję?", answer: "Cena fotografa na konferencję zależy od długości wydarzenia. Stawka godzinowa wynosi 250 zł za godzinę, a stawka dzienna od 1800 zł. Wszystkie pakiety zawierają retusz zdjęć w cenie." },
-  { question: "Jak szybko otrzymamy zdjęcia z konferencji?", answer: "Zdjęcia z konferencji dostarczamy w ciągu 24 godzin od zakończenia wydarzenia. Oferujemy również usługę zdjęć live, gdzie pierwsze partie zdjęć trafiają do klienta jeszcze w trakcie trwania eventu dzięki obecności fotoedytora na miejscu." },
-  { question: "Czy retuszujecie zdjęcia z konferencji?", answer: "Tak! W przeciwieństwie do wielu fotografów eventowych, my retuszujemy wszystkie zdjęcia z konferencji w cenie usługi. Wiemy, jak ważny jest profesjonalny wygląd osób na zdjęciach biznesowych przeznaczonych do promocji na LinkedIn, Facebooku czy Instagramie." },
-  { question: "Na jakim terenie działacie?", answer: "Konferencje i eventy branżowe fotografujemy głównie na terenie Krakowa, Tarnowa, Rzeszowa, Warszawy, Katowic oraz Kielc, ale dojeżdżamy na terenie całej Polski. Realizujemy również reportaże poza granicami kraju — miejsce nie ma dla nas znaczenia." },
-  { question: "Czy oferujecie również nagrania wideo z konferencji?", answer: "Tak, oprócz reportażu fotograficznego oferujemy relacje wideo, teledyski, spoty promocyjne, rejestrację wywiadów i wypowiedzi, streaming live oraz inne formy filmowe dostosowane do potrzeb klienta." },
-  { question: "Czym są zdjęcia live?", answer: "Zdjęcia live to usługa, w której na lokację oprócz fotografa przyjeżdża również fotoedytor. Dzięki temu pierwsze partie zdjęć trafiają do klienta jeszcze w czasie trwania eventu — idealne do natychmiastowej publikacji na social media." },
+  { question: "Ile kosztuje fotograf na konferencję?", answer: "Cena fotografa na konferencję zależy od długości wydarzenia. Stawka godzinowa wynosi od 250 zł, a stawka dzienna od 1800 zł. Wszystkie pakiety zawierają retusz zdjęć w cenie." },
+  { question: "Jak szybko otrzymamy zdjęcia z konferencji?", answer: "Standardowo w <strong>5–7 dni</strong> od zakończenia wydarzenia. Możesz je też dostawać w czasie rzeczywistym, jeszcze w trakcie konferencji. Wtedy zamów <a href='/oferta/zdjecia-live' class='text-blue-600 dark:text-blue-400 hover:underline'>zdjęcia live</a>." },
+  { question: "Czy retuszujecie zdjęcia z konferencji?", answer: "Tak, retuszujemy wszystkie zdjęcia z konferencji w cenie usługi. Możesz je od razu publikować na LinkedIn, Facebooku czy Instagramie." },
+  { question: "Na jakim terenie działacie?", answer: "Konferencje fotografujemy głównie w Krakowie, Tarnowie, Rzeszowie, Warszawie, Katowicach i Kielcach. Dojeżdżamy też w całej Polsce i za granicę." },
+  { question: "Czy oferujecie również nagrania wideo z konferencji?", answer: "Tak. Robimy relacje wideo, teledyski, spoty promocyjne, nagrania wywiadów i wypowiedzi oraz streaming live." },
+  { question: "Czym są zdjęcia live?", answer: "Na wydarzenie oprócz fotografa przyjeżdża fotoedytor. Obrabia zdjęcia na miejscu, więc pierwsze partie publikujesz na social media jeszcze w czasie eventu." },
 ];
 
 const faqSchemaItems = faqData.map(q => ({ name: q.question, acceptedAnswer: { text: q.answer } }));
 
 const schema = createOfferPageGraph({
   serviceName: "Fotograf na Konferencję Kraków",
-  serviceDescription: "Profesjonalna fotografia na konferencje, eventy firmowe i wydarzenia branżowe. Zdjęcia w 24h, retusz w cenie, obsługa w całej Polsce.",
+  serviceDescription: "Profesjonalna fotografia na konferencje, eventy firmowe i wydarzenia branżowe. Zdjęcia w 5–7 dni albo w czasie rzeczywistym, retusz w cenie, obsługa w całej Polsce.",
   serviceUrl: `${siteUrl}/oferta/fotograf-na-konferencje-krakow`,
   faqItems: faqSchemaItems,
   breadcrumbItems: [
@@ -32,13 +32,13 @@ const schema = createOfferPageGraph({
 
 const metadata = {
   title: 'Fotograf na Konferencję Kraków | Profesjonalna Fotografia Eventowa',
-  description: 'Profesjonalny fotograf na konferencje i eventy firmowe w Krakowie, Warszawie, Katowicach. Zdjęcia w 24h, retusz w cenie, fotografia live na LinkedIn i social media. Sprawdź ofertę!',
+  description: 'Profesjonalny fotograf na konferencje i eventy firmowe w Krakowie, Warszawie, Katowicach. Zdjęcia w 5–7 dni albo live na LinkedIn i social media, retusz w cenie. Sprawdź ofertę!',
   openGraph: {
     type: 'website',
     locale: 'pl_PL',
     site_name: 'Imprezowy Fotograf',
     title: 'Fotograf na Konferencję | Imprezowy Fotograf',
-    description: 'Profesjonalna fotografia konferencyjna i eventowa. Zdjęcia w 24h, retusz w cenie, obsługa w całej Polsce.',
+    description: 'Profesjonalna fotografia konferencyjna i eventowa. Zdjęcia w 5–7 dni albo live, retusz w cenie, obsługa w całej Polsce.',
   },
   canonical: 'https://imprezowyfotograf.pl/oferta/fotograf-na-konferencje-krakow',
 };
@@ -73,7 +73,7 @@ import KonferencjeCover from '~/assets/images/covers/konferencje_cover.jpg';
     </Fragment>
 
     <Fragment slot="subtitle">
-      Fotografia eventowa to nie tylko rejestrowanie przebiegu zdarzeń, ale także <strong>opowiadanie historii</strong>. Skupiamy się na kluczowych momentach, interakcjach między uczestnikami oraz atmosferze spotkania. <strong>Zdjęcia nawet w 24h</strong>, retusz w cenie, obsługa w całej Polsce.
+      Fotografujemy prelekcje, rozmowy uczestników i momenty, które wskażesz. Oddajemy je w <strong>5–7 dni</strong>, a jeśli zamówisz <a href="/oferta/zdjecia-live" class="text-blue-600 dark:text-blue-400 hover:underline">zdjęcia live</a>, w czasie rzeczywistym. Retusz w cenie, obsługa w całej Polsce.
     </Fragment>
   </Hero>
 
@@ -86,19 +86,19 @@ import KonferencjeCover from '~/assets/images/covers/konferencje_cover.jpg';
         </h2>
         <div class="prose prose-lg dark:prose-invert max-w-none text-gray-600 dark:text-gray-400">
           <p class="mb-4">
-            Fotografia eventowa to nie tylko rejestrowanie przebiegu zdarzeń, ale także opowiadanie historii. Podczas fotografowania konferencji i wydarzeń branżowych skupiamy się na kluczowych momentach nakreślonych przez zlecającego, interakcjach między uczestnikami oraz odpowiednim uchwyceniu atmosfery spotkania. Zwracamy także uwagę na emocje i detale. Tworząc relację skupiamy się na wykonaniu jak najlepszych kadrów, jednocześnie staramy się nie przeszkadzać i nie zwracać na siebie uwagi uczestników wydarzenia.
+            Przed konferencją ustalamy z Wami, które momenty są najważniejsze. Potem fotografujemy prelekcje, rozmowy uczestników, emocje i detale. Staramy się przy tym nie przeszkadzać i nie zwracać na siebie uwagi.
           </p>
           <p class="mb-4">
-            W przypadku konferencji dość często organizatorom zależy na szybkim otrzymaniu zdjęć — do promocji na <strong>LinkedIn</strong>, <strong>Facebooku</strong> czy <strong>Instagramie</strong>. Z tego powodu czas oddania materiału z konferencji skracamy do minimum. Zwykle jest to od <strong>12 do 48 godzin</strong> od zakończenia imprezy. Oferujemy również tzw. <strong>zdjęcia live</strong> — jeśli jest taka konieczność, na lokację oprócz fotografa przyjeżdża również fotoedytor. Dzięki takiemu rozwiązaniu pierwsze partie zdjęć trafiają do Was jeszcze w czasie trwania eventu.
+            Relację z konferencji często chcecie szybko pokazać na <strong>LinkedIn</strong>, <strong>Facebooku</strong> czy <strong>Instagramie</strong>. Standardowo oddajemy materiał w <strong>5–7 dni</strong>. Jeśli potrzebujecie go od razu, zamówcie <a href="/oferta/zdjecia-live" class="text-blue-600 dark:text-blue-400 hover:underline">zdjęcia live</a>. Zabieramy wtedy ze sobą fotoedytora i pierwsze partie dostajecie jeszcze w trakcie eventu.
           </p>
           <p class="mb-4">
-            Niewielu fotografów retuszuje skórę osób na zdjęciach eventowych, ponieważ retusz zabiera sporo czasu. My jednak wiemy, jak ważny jest dobry wygląd osób na naszych zdjęciach i dlatego <strong>retuszujemy wszystkie zdjęcia</strong>!
+            Retusz skóry zabiera sporo czasu, więc niewielu fotografów robi go na zdjęciach eventowych. My <strong>retuszujemy wszystkie zdjęcia</strong>.
           </p>
           <p class="mb-4">
-            Konferencje i inne eventy branżowe fotografujemy zwykle na terenie <strong>Krakowa</strong>, <strong>Tarnowa</strong>, <strong>Rzeszowa</strong>, <strong>Warszawy</strong>, <strong>Katowic</strong> oraz <strong>Kielc</strong>, ale dojeżdżamy na terenie całej Polski. Zdarza nam się również realizować reportaże poza granicami kraju. Miejsce nie ma dla nas znaczenia — dojedziemy i dolecimy gdzie trzeba.
+            Pracujemy zwykle w <strong>Krakowie</strong>, <strong>Tarnowie</strong>, <strong>Rzeszowie</strong>, <strong>Warszawie</strong>, <strong>Katowicach</strong> i <strong>Kielcach</strong>. W inne miejsca w Polsce i za granicą dojedziemy albo dolecimy.
           </p>
           <p>
-            <strong>Nagrywamy również filmy!</strong> Oprócz reportażu fotograficznego oferujemy także relacje wideo, teledyski, spoty promocyjne, rejestrację wywiadów i wypowiedzi, streaming live oraz inne formy filmowe — w zależności od potrzeb konkretnego klienta.
+            <strong>Nagrywamy również filmy!</strong> Robimy relacje wideo, teledyski, spoty promocyjne, wywiady i streaming live.
           </p>
         </div>
       </div>
@@ -112,19 +112,19 @@ import KonferencjeCover from '~/assets/images/covers/konferencje_cover.jpg';
         Jakie wydarzenia firmowe fotografujemy?
       </h2>
       <p class="text-center text-gray-600 dark:text-gray-400 mb-12 max-w-2xl mx-auto">
-        Obsługujemy szeroki zakres wydarzeń biznesowych — od konferencji po imprezy integracyjne.
+        Od konferencji po imprezy integracyjne.
       </p>
       
       <Features
         items={[
           {
             title: 'Konferencje branżowe',
-            description: 'Profesjonalna dokumentacja konferencji i kongresów branżowych — prelekcje, panele dyskusyjne, networking.',
+            description: 'Prelekcje, panele dyskusyjne i networking na konferencjach oraz kongresach.',
             icon: 'tabler:presentation',
           },
           {
             title: 'Imprezy firmowe i bankiety',
-            description: 'Obsługa fotograficzna gali, bankietów, wigilii firmowych i imprez integracyjnych.',
+            description: 'Zdjęcia z gal, bankietów, wigilii firmowych i imprez integracyjnych.',
             icon: 'tabler:building',
           },
           {
@@ -134,17 +134,17 @@ import KonferencjeCover from '~/assets/images/covers/konferencje_cover.jpg';
           },
           {
             title: 'Targi i wystawy',
-            description: 'Dokumentacja targów branżowych, wystaw i eventów promocyjnych.',
+            description: 'Zdjęcia z targów branżowych, wystaw i eventów promocyjnych.',
             icon: 'tabler:shopping-cart',
           },
           {
             title: 'Szkolenia i warsztaty',
-            description: 'Zdjęcia ze szkoleń, warsztatów, sesji trainingowych i spotkań rozwojowych.',
+            description: 'Zdjęcia ze szkoleń, warsztatów, sesji treningowych i spotkań rozwojowych.',
             icon: 'tabler:school',
           },
           {
             title: 'Spotkania biznesowe',
-            description: 'Dokumentacja ważnych spotkań biznesowych, negocjacji i podpisywania umów.',
+            description: 'Zdjęcia ze spotkań, negocjacji i podpisywania umów.',
             icon: 'tabler:users',
           },
         ]}
@@ -226,7 +226,7 @@ import KonferencjeCover from '~/assets/images/covers/konferencje_cover.jpg';
         Opcje dodatkowe
       </h2>
       <p class="text-center text-gray-600 dark:text-gray-400 mb-12 max-w-2xl mx-auto">
-        Do pakietów można dobrać opcje dodatkowe. Istnieje również możliwość skomponowania oferty od podstaw bazując na Waszych oczekiwaniach.
+        Do pakietu możecie dobrać opcje dodatkowe albo ułożyć z nami ofertę od podstaw.
       </p>
       
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
@@ -237,7 +237,7 @@ import KonferencjeCover from '~/assets/images/covers/konferencje_cover.jpg';
         
         <div class="bg-white dark:bg-gray-900 rounded-lg p-6 border border-gray-200 dark:border-gray-700">
           <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-2">Ścianka fotograficzna</h3>
-          <p class="text-gray-600 dark:text-gray-400 text-sm">Zdjęcia na jednolitym lub zaaranżowanym tle — idealne na eventy firmowe.</p>
+          <p class="text-gray-600 dark:text-gray-400 text-sm">Zdjęcia na jednolitym lub zaaranżowanym tle.</p>
         </div>
         
         <div class="bg-white dark:bg-gray-900 rounded-lg p-6 border border-gray-200 dark:border-gray-700">
@@ -247,7 +247,7 @@ import KonferencjeCover from '~/assets/images/covers/konferencje_cover.jpg';
         
         <div class="bg-white dark:bg-gray-900 rounded-lg p-6 border border-gray-200 dark:border-gray-700">
           <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-2">Fotoedytor na miejscu</h3>
-          <p class="text-gray-600 dark:text-gray-400 text-sm">Zdjęcia z wydarzenia „w czasie rzeczywistym" na serwerze — idealne do social media.</p>
+          <p class="text-gray-600 dark:text-gray-400 text-sm">Zdjęcia z wydarzenia „w czasie rzeczywistym" na serwerze, gotowe na social media.</p>
         </div>
         
         <div class="bg-white dark:bg-gray-900 rounded-lg p-6 border border-gray-200 dark:border-gray-700">
@@ -257,7 +257,7 @@ import KonferencjeCover from '~/assets/images/covers/konferencje_cover.jpg';
         
         <div class="bg-white dark:bg-gray-900 rounded-lg p-6 border border-gray-200 dark:border-gray-700">
           <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-2">Spot promocyjny</h3>
-          <p class="text-gray-600 dark:text-gray-400 text-sm">Film nagrany przed wydarzeniem i to wydarzenie reklamujący.</p>
+          <p class="text-gray-600 dark:text-gray-400 text-sm">Film, który nagrywamy przed wydarzeniem, żeby je zareklamować.</p>
         </div>
         
         <div class="bg-white dark:bg-gray-900 rounded-lg p-6 border border-gray-200 dark:border-gray-700">
@@ -272,13 +272,13 @@ import KonferencjeCover from '~/assets/images/covers/konferencje_cover.jpg';
         
         <div class="bg-white dark:bg-gray-900 rounded-lg p-6 border border-gray-200 dark:border-gray-700">
           <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-2">Nagrania / zdjęcia drona</h3>
-          <p class="text-gray-600 dark:text-gray-400 text-sm">Ujęcia z lotu ptaka — jako dodatek do teledysku lub samodzielne zdjęcia.</p>
+          <p class="text-gray-600 dark:text-gray-400 text-sm">Ujęcia z lotu ptaka, jako dodatek do teledysku lub samodzielne zdjęcia.</p>
         </div>
       </div>
       
       <div class="text-center mt-8">
         <p class="text-gray-600 dark:text-gray-400 mb-4">
-          Potrzebujesz czegoś innego? <a href="/kontakt" class="text-blue-600 dark:text-blue-400 hover:underline font-medium">Skontaktuj się z nami</a> — być może potrafimy i możemy to dla Ciebie zrobić!
+          Potrzebujesz czegoś innego? <a href="/kontakt" class="text-blue-600 dark:text-blue-400 hover:underline font-medium">Skontaktuj się z nami</a>, może potrafimy to dla Ciebie zrobić!
         </p>
       </div>
     </div>
@@ -300,7 +300,7 @@ import KonferencjeCover from '~/assets/images/covers/konferencje_cover.jpg';
       <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-4xl mx-auto">
         <a href="/oferta/zdjecia-live" class="group block bg-gray-50 dark:bg-gray-800 rounded-lg p-6 border border-gray-200 dark:border-gray-700 hover:border-blue-500 dark:hover:border-blue-400 transition-colors">
           <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-2 group-hover:text-blue-600 dark:group-hover:text-blue-400">Zdjęcia live</h3>
-          <p class="text-gray-600 dark:text-gray-400 text-sm">Zdjęcia z eventu w czasie rzeczywistym — idealne do natychmiastowej publikacji.</p>
+          <p class="text-gray-600 dark:text-gray-400 text-sm">Zdjęcia do publikacji jeszcze w trakcie eventu.</p>
         </a>
         <a href="/oferta/video-eventowe" class="group block bg-gray-50 dark:bg-gray-800 rounded-lg p-6 border border-gray-200 dark:border-gray-700 hover:border-blue-500 dark:hover:border-blue-400 transition-colors">
           <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-2 group-hover:text-blue-600 dark:group-hover:text-blue-400">Video eventowe</h3>
@@ -308,7 +308,7 @@ import KonferencjeCover from '~/assets/images/covers/konferencje_cover.jpg';
         </a>
         <a href="/oferta/streaming-video" class="group block bg-gray-50 dark:bg-gray-800 rounded-lg p-6 border border-gray-200 dark:border-gray-700 hover:border-blue-500 dark:hover:border-blue-400 transition-colors">
           <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-2 group-hover:text-blue-600 dark:group-hover:text-blue-400">Streaming live</h3>
-          <p class="text-gray-600 dark:text-gray-400 text-sm">Profesjonalna realizacja transmisji na żywo z konferencji i eventów.</p>
+          <p class="text-gray-600 dark:text-gray-400 text-sm">Transmisje na żywo z konferencji i eventów.</p>
         </a>
       </div>
     </div>

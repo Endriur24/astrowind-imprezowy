@@ -8,10 +8,10 @@ import { createOfferPageGraph, siteUrl } from '~/utils/schema';
 import streamingVideoCover from '~/assets/images/covers/streaming_video_cover.jpg';
 
 const faqData = [
-  { question: "Ile kosztuje streaming wideo z konferencji?", answer: "Koszt streamingu wideo z konferencji zależy od <strong>skali wydarzenia</strong>, liczby kamer, potrzebnej kadry technicznej oraz wymogów technicznych. Prosimy o kontakt w celu wyceny — dopasowujemy parametry do budżetu klienta, zapewniając najwyższy stosunek jakości do ceny." },
-  { question: "Czy streamujecie na YouTube/Facebook?", answer: "Tak, realizujemy transmisje na wszystkie popularne platformy: <strong>YouTube</strong>, <strong>Facebook</strong>, <strong>LinkedIn</strong>, <strong>Vimeo</strong>, a także platformy dedykowane i prywatne. Konfigurujemy wszystkie parametry techniczne." },
-  { question: "Jakie sprzęt używacie do streamingu?", answer: "Stosujemy <strong>profesjonalny sprzęt wideo i audio</strong>: kamery 4K, miksery wideo, systemy audio, dedykowane enkodery, a także <strong>drony do transmisji z powietrza</strong>. Każda realizacja jest przygotowywana indywidualnie pod specyfikę wydarzenia." },
-  { question: "Na jakim terenie realizujecie streamy?", answer: "Streaming wideo realizujemy na terenie <strong>całej Polski</strong> — głównie w Krakowie, Warszawie, Katowicach i innych dużych miastach. Możliwe są również realizacje za granicą." },
+  { question: "Ile kosztuje streaming wideo z konferencji?", answer: "Cena zależy od <strong>skali wydarzenia</strong>, liczby kamer, wielkości ekipy i wymogów technicznych. Napisz, jaki masz budżet, a dopasujemy do niego parametry transmisji." },
+  { question: "Czy streamujecie na YouTube/Facebook?", answer: "Tak. Transmitujemy na <strong>YouTube</strong>, <strong>Facebooku</strong>, <strong>LinkedIn</strong> i <strong>Vimeo</strong>, a także na platformach dedykowanych i prywatnych. Wszystkie parametry techniczne konfigurujemy za Ciebie." },
+  { question: "Jakiego sprzętu używacie do streamingu?", answer: "Pracujemy na kamerach 4K, mikserach wideo, systemach audio i dedykowanych enkoderach. Mamy też <strong>drony do transmisji z powietrza</strong>. Zestaw dobieramy do wydarzenia." },
+  { question: "Na jakim terenie realizujecie streamy?", answer: "W <strong>całej Polsce</strong>, głównie w Krakowie, Warszawie, Katowicach i innych dużych miastach. Możemy też pojechać za granicę." },
 ];
 
 const faqSchemaItems = faqData.map(q => ({ name: q.question, acceptedAnswer: { text: q.answer } }));
@@ -70,21 +70,15 @@ const metadata = {
       Streaming Wideo Live
     </Fragment>
     <Fragment slot="subtitle">
-      <strong>Transmisje na żywo z konferencji, wykładów i eventów</strong> — profesjonalna obsługa AV, webinary, programy dedykowane. Kraków i cała Polska.
+      <strong>Transmisje na żywo z konferencji, wykładów i eventów</strong>, webinary i programy dedykowane. Kraków i cała Polska.
     </Fragment>
   </Hero>
 
   <section class="py-16 bg-gray-50 dark:bg-gray-800">
     <div class="container px-4 mx-auto">
       <h2 class="text-3xl font-bold text-gray-900 dark:text-white mb-6 text-center">Streaming wideo z konferencji i eventów</h2>
-      <p class="text-gray-600 dark:text-gray-400 text-lg leading-relaxed max-w-3xl mx-auto mb-6 text-center">
-        Szukasz <strong>streamingu wideo z konferencji lub wydarzenia</strong>? Realizujemy <strong>transmisje live</strong> z konferencji, wykładów, prelekcji, prezentacji i wywiadów — zarówno w formie w 100% zdalnej, jak i hybrydowej. Oferujemy również <strong>live streaming z drona</strong> nad Krakowem i całą Polską.
-      </p>
-      <p class="text-gray-600 dark:text-gray-400 text-lg leading-relaxed max-w-3xl mx-auto mb-6 text-center">
-        W naszej ofercie znajdziesz <strong>rejestrację wideo konferencji</strong>, produkcję webinarów oraz programów dedykowanych w stylu telewizyjnym. Mamy w swoich szeregach realizatorów audio, wideo, operatorów kamer oraz grafików tworzących materiały wizualne na potrzeby transmisji.
-      </p>
       <p class="text-gray-600 dark:text-gray-400 text-lg leading-relaxed max-w-3xl mx-auto text-center">
-        Realizujemy streamy na <strong>YouTube</strong>, <strong>Facebook</strong>, <strong>LinkedIn</strong>, <strong>Vimeo</strong> oraz platformy prywatne. Działamy głównie na terenie <strong>Krakowa</strong> i całej <strong>Polski</strong>.
+        Realizujemy <strong>streaming konferencji</strong>, wykładów, prezentacji i wywiadów, w formie zdalnej albo hybrydowej. Nadajemy na <strong>YouTube</strong>, <strong>Facebooku</strong>, <strong>LinkedIn</strong>, <strong>Vimeo</strong> i platformach prywatnych. Pracujemy głównie w <strong>Krakowie</strong>, a dojeżdżamy w całej <strong>Polsce</strong>.
       </p>
     </div>
   </section>
@@ -92,11 +86,11 @@ const metadata = {
   <section class="py-16 bg-white dark:bg-gray-900">
     <div class="container px-4 mx-auto">
       <div class="prose prose-lg dark:prose-invert max-w-none">
-        <h2>Realizujemy transmisje wideo na żywo</h2>
-        <p>Transmisje live z konferencji, wykładów, prelekcji, prezentacji i wywiadów — zarówno w formie 100% zdalnej jak i hybrydowej — to również element naszej oferty! Realizujemy <strong>live wideo z eventów</strong>, a także produkujemy <strong>webinary</strong> i <strong>programy dedykowane</strong> (w stylu telewizyjnym). Mamy w swoich szeregach realizatorów audio, wideo, operatorów kamer oraz grafików tworzących materiały wizualne na potrzeby transmisji.</p>
-        <p>Tego typu realizacje są bardzo zróżnicowane — zwłaszcza pod kątem liczby potrzebnej kadry, sprzętu, opracowania logistyki oraz planu działania i innych rozwiązań technicznych. Dopasowujemy wszystkie te parametry do potrzeb i budżetu klienta, tak by zapewnić najwyższy stosunek jakości do ceny.</p>
-        <p>Nasza doświadczona kadra obsługiwała m.in. konferencje z dostępem tak publicznym jak i prywatnym, standardowe i hybrydowe, <strong>transmisje z obsługą połączeń telefonicznych</strong>, a także <strong>studia live z wywiadami na żywo</strong> i dużą liczbą materiałów multimedialnych.</p>
-        <p>Oferujemy również <strong>streaming z drona</strong> — idealny na eventy plenerowe, zawody sportowe i wydarzenia z lotu ptoka. Transmisje z drona realizujemy na terenie <strong>Krakowa</strong> i całej <strong>Polski</strong>.</p>
+        <h2>Realizacja transmisji na żywo i online</h2>
+        <p>Oprócz <strong>transmisji eventów firmowych</strong> i konferencji produkujemy <strong>webinary</strong> oraz <strong>programy dedykowane</strong> w stylu telewizyjnym. W ekipie mamy realizatorów audio i wideo, operatorów kamer oraz grafików, którzy przygotowują materiały do transmisji.</p>
+        <p>Liczbę osób, sprzęt i plan działania dobieramy do Twojego wydarzenia i budżetu.</p>
+        <p>Obsługiwaliśmy konferencje publiczne i prywatne, standardowe i hybrydowe, <strong>transmisje z połączeniami telefonicznymi</strong> oraz <strong>studia z wywiadami na żywo</strong> i dużą liczbą materiałów multimedialnych.</p>
+        <p>Zrobimy też <strong>streaming z drona</strong>. Zawody sportowe albo event plenerowy pokażemy wtedy z lotu ptoka.</p>
       </div>
     </div>
   </section>
@@ -116,11 +110,11 @@ const metadata = {
         </a>
         <a href="/oferta/zdjecia-live" class="group block bg-gray-50 dark:bg-gray-800 rounded-lg p-6 border border-gray-200 dark:border-gray-700 hover:border-blue-500 dark:hover:border-blue-400 transition-colors">
           <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-2 group-hover:text-blue-600 dark:group-hover:text-blue-400">Zdjęcia live</h3>
-          <p class="text-gray-600 dark:text-gray-400 text-sm">Zdjęcia w czasie rzeczywistym — idealne do social media.</p>
+          <p class="text-gray-600 dark:text-gray-400 text-sm">Zdjęcia na social media jeszcze w trakcie imprezy.</p>
         </a>
         <a href="/oferta/fotograf-na-konferencje-krakow" class="group block bg-gray-50 dark:bg-gray-800 rounded-lg p-6 border border-gray-200 dark:border-gray-700 hover:border-blue-500 dark:hover:border-blue-400 transition-colors">
           <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-2 group-hover:text-blue-600 dark:group-hover:text-blue-400">Fotograf na konferencję</h3>
-          <p class="text-gray-600 dark:text-gray-400 text-sm">Profesjonalna dokumentacja konferencji i kongresów.</p>
+          <p class="text-gray-600 dark:text-gray-400 text-sm">Zdjęcia z konferencji i kongresów.</p>
         </a>
       </div>
     </div>

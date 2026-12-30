@@ -8,10 +8,10 @@ import { createOfferPageGraph, siteUrl } from '~/utils/schema';
 import imprezyStudenckieCover from '~/assets/images/covers/imprezy_studenckie_cover.jpg';
 
 const faqData = [
-  { question: "Ile kosztuje fotograf na imprezę studencką?", answer: "Koszt fotografa na imprezę studencką zależy od <strong>rodzaju wydarzenia</strong>, liczby godzin i zakresu usług. Oferujemy elastyczne pakiety dopasowane do budżetu organizacji studenckich. Zapraszamy do kontaktu po wycenę." },
-  { question: "Jak szybko dostaniemy zdjęcia z imprezy studenckiej?", answer: "Standardowy czas dostarczenia zdjęć z imprez studenckich to <strong>5-7 dni roboczych</strong>. Istnieje możliwość szybszego oddania w <strong>72h lub 24h</strong>. Oferujemy również usługę <strong>live edit</strong>, gdzie zdjęcia oddawane są jeszcze w trakcie trwania wydarzenia." },
-  { question: "Czy fotografujecie bale wydziałowe?", answer: "Tak! <strong>Bale wydziałowe</strong> to jedna z naszych najpopularniejszych realizacji. Fotografujemy również dyskoteki, rajdy studenckie, zmagania o puchar dziekana i inne wydarzenia studenckie." },
-  { question: "Czy oferujecie zdjęcia live na imprezy studenckie?", answer: "Tak! Oferujemy <strong>zdjęcia live</strong> — zabieramy na lokację fotoedytora, który na bieżąco przygotowuje zdjęcia do publikacji. Możecie publikować foty na social mediach jeszcze <strong>w trakcie imprezy</strong>." },
+  { question: "Ile kosztuje fotograf na imprezę studencką?", answer: "Cena zależy od <strong>rodzaju wydarzenia</strong>, liczby godzin i zakresu usług. Napiszcie, jaki budżet ma Wasza organizacja, a dopasujemy do niego pakiet." },
+  { question: "Jak szybko dostaniemy zdjęcia z imprezy studenckiej?", answer: "Zdjęcia z imprez studenckich oddajemy standardowo w <strong>5 dni</strong>. Inny termin, także <strong>72h lub 24h</strong>, możemy ustalić. Oferujemy również usługę <strong>live edit</strong>, gdzie zdjęcia oddawane są jeszcze w trakcie trwania wydarzenia." },
+  { question: "Czy fotografujecie bale wydziałowe?", answer: "Tak, <strong>bale wydziałowe</strong> to jedne z naszych najczęstszych zleceń. Fotografujemy też dyskoteki, rajdy studenckie i zmagania o puchar dziekana." },
+  { question: "Czy oferujecie zdjęcia live na imprezy studenckie?", answer: "Tak. Zabieramy ze sobą fotoedytora, który na bieżąco przygotowuje <strong>zdjęcia live</strong>. Możecie je publikować na social mediach jeszcze <strong>w trakcie imprezy</strong>." },
 ];
 
 const faqSchemaItems = faqData.map(q => ({ name: q.question, acceptedAnswer: { text: q.answer } }));
@@ -70,21 +70,15 @@ const metadata = {
       Fotograf na imprezę studencką
     </Fragment>
     <Fragment slot="subtitle">
-      <strong>Fotografia studencka w Krakowie</strong> — bale wydziałowe, dyskoteki, rajdy studenckie, puchar dziekana. <strong>Retusz w cenie</strong>, zdjęcia live, teledyski.
+      <strong>Fotografia studencka w Krakowie</strong>: bale wydziałowe, dyskoteki, rajdy studenckie, puchar dziekana. <strong>Retusz w cenie</strong>, zdjęcia live, teledyski.
     </Fragment>
   </Hero>
 
   <section class="py-16 bg-gray-50 dark:bg-gray-800">
     <div class="container px-4 mx-auto">
       <h2 class="text-3xl font-bold text-gray-900 dark:text-white mb-6 text-center">Fotograf na imprezę studencką w Krakowie</h2>
-      <p class="text-gray-600 dark:text-gray-400 text-lg leading-relaxed max-w-3xl mx-auto mb-6 text-center">
-        Szukasz <strong>fotografa na imprezę studencką w Krakowie</strong>? Mamy młodą ekipę, która doskonale rozumie klimat wydarzeń studenckich. Fotografujemy <strong>bale wydziałowe</strong>, <strong>dyskoteki</strong> (wydziałówki), <strong>rajdy studenckie</strong>, zmagania o <strong>puchar dziekana</strong> i inne imprezy akademickie.
-      </p>
-      <p class="text-gray-600 dark:text-gray-400 text-lg leading-relaxed max-w-3xl mx-auto mb-6 text-center">
-        W przeciwieństwie do wielu fotografów — <strong>retuszujemy wszystkie zdjęcia</strong> w cenie usługi. Oferujemy również <strong>zdjęcia live</strong>, <strong>teledyski</strong> i <strong>spoty wideo</strong>. Standardowy czas dostawy to 24-72h, ale pierwsze zdjęcia możecie mieć jeszcze podczas imprezy.
-      </p>
       <p class="text-gray-600 dark:text-gray-400 text-lg leading-relaxed max-w-3xl mx-auto text-center">
-        Działamy głównie na terenie <strong>Krakowa</strong>, <strong>Tarnowa</strong>, <strong>Rzeszowa</strong>, <strong>Warszawy</strong>, <strong>Katowic</strong> oraz <strong>Kielc</strong>, ale dojeżdżamy na terenie <strong>całej Polski</strong>.
+        Fotografujemy <strong>bale wydziałowe</strong>, <strong>dyskoteki</strong> (wydziałówki), <strong>rajdy studenckie</strong> i zmagania o <strong>puchar dziekana</strong>. Działamy głównie w <strong>Krakowie</strong>, Tarnowie, Rzeszowie, Warszawie, Katowicach i Kielcach, a na rajdy dojeżdżamy tam, gdzie trzeba.
       </p>
     </div>
   </section>
@@ -93,12 +87,11 @@ const metadata = {
     <div class="container px-4 mx-auto">
       <div class="prose prose-lg dark:prose-invert max-w-none">
         <h2>Studia to najbardziej imprezowy okres w życiu człowieka</h2>
-        <p>Nie oszukujmy się - studia są nie tylko po to, by się uczyć, ale też (a nawet przede wszystkim) po to, żeby poznawać nowych ludzi i spędzać z nimi dobrze czas - chociażby bawiąc się na różnego rodzaju imprezach. Bale wydziałowe i uczelniane, dyskoteki (wydziałówki), rajdy studenckie, zmagania o puchar dziekana/rektora na stokach narciarskich - to tylko niektóre z nich. Jako, że mamy stosunkowo młodą ekipę, to realizacja reportaży z takich wydarzeń jest dla nas czymś, co przychodzi nam bardzo naturalnie. I tak jak na każdej imprezie - bawimy się tak samo dobrze jak Wy!</p>
-        <p>Studenci lubią mieć wszystko szybko - zaliczenie i... zdjęcia z imprez. Dlatego zawsze staramy się pracować sprawnie i ekspresowo, jednocześnie dążymy do przekazania reportaży o najwyższej jakości. W przypadku zdjęć z imprez studenckich standardowy czas dostarczenia zdjęć różni się w zależności od rodzaju eventu - możecie to sprawdzić zaglądając do oferty poniżej.</p>
-        <p>Oferujemy także możliwość wykonania tzw. <strong>zdjęć live</strong> - zabieramy wtedy na lokację fotoedytora. Osoba taka na bieżąco przygotowuje dla Was pierwszą partię zdjęć, które trafiają do Was jeszcze <strong>podczas trwania wydarzenia</strong>. Dzięki takiemu rozwiązaniu możecie publikować foty na bieżąco na Waszych social mediach. W przypadku wydarzeń kilkudniowych jest również możliwość dostarczenia zdjęć bez udziału fotoedytora na miejscu - jest to opcja do ustalenia indywidualnie.</p>
-        <p>Wielu fotografów na rynku nie wykonuje retuszu skóry na zdjęciach eventowych. Dlaczego? Ponieważ retusz zabiera dużo czasu, a obrobione w ten sposób zdjęcia również dość dużo przestrzeni dyskowej. My jednak idziemy pod prąd tego nurtu i jeśli tego chcecie - <strong>retuszujemy wszystkie zdjęcia</strong> z Waszych eventów!</p>
-        <p>W zakresie zdjęć z eventów studenckich działamy najczęściej na terenie <strong>Krakowa</strong>, <strong>Tarnowa</strong>, <strong>Rzeszowa</strong>, <strong>Warszawy</strong>, <strong>Katowic</strong> oraz <strong>Kielc</strong>, ale dojeżdżamy na terenie <strong>całej Polski</strong>. W przypadku rajdów oczywiście dojeżdżamy gdzie trzeba.</p>
-        <p><strong>Nagrywamy również filmy!</strong> Oprócz reportaży foto z wydarzeń oferujemy również <strong>teledyski i spoty wideo</strong> oraz inne formy filmowe - w zależności od Waszych potrzeb. Trzeba nagrać <strong>film promujący wydział lub uczelnianą radę samorządu</strong>? Nie ma problemu! To też nagramy i zmontujemy!</p>
+        <p>Nie oszukujmy się: na studia idzie się też po to, żeby poznawać ludzi i dobrze się z nimi bawić, na balach, wydziałówkach czy stokach narciarskich. Mamy młodą ekipę, więc na takich imprezach czujemy się jak u siebie. Bawimy się tak samo dobrze jak Wy!</p>
+        <p>Studenci lubią mieć wszystko szybko: zaliczenie i... zdjęcia z imprez. Standardowo oddajemy je w <strong>5 dni</strong>, a inny termin możemy ustalić.</p>
+        <p>Przy <strong>zdjęciach live</strong> zabieramy ze sobą fotoedytora. Na bieżąco obrabia pierwszą partię, a Wy wrzucacie foty na sociale jeszcze <strong>podczas imprezy</strong>. Na wydarzeniach kilkudniowych możemy podsyłać zdjęcia w trakcie także bez fotoedytora na miejscu. To ustalamy indywidualnie.</p>
+        <p>Retusz skóry zabiera dużo czasu i miejsca na dysku, dlatego wielu fotografów go pomija. My idziemy pod prąd i jeśli tego chcecie, <strong>retuszujemy wszystkie zdjęcia</strong> z Waszych eventów, w cenie usługi.</p>
+        <p><strong>Nagrywamy również filmy!</strong> Robimy teledyski i spoty wideo. Trzeba nagrać <strong>film promujący wydział lub samorząd</strong>? To też nagramy i zmontujemy.</p>
       </div>
     </div>
   </section>
@@ -114,7 +107,7 @@ const metadata = {
       <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-4xl mx-auto">
         <a href="/oferta/fotograf-na-studniowke" class="group block bg-gray-50 dark:bg-gray-800 rounded-lg p-6 border border-gray-200 dark:border-gray-700 hover:border-blue-500 dark:hover:border-blue-400 transition-colors">
           <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-2 group-hover:text-blue-600 dark:group-hover:text-blue-400">Fotograf na studniówkę</h3>
-          <p class="text-gray-600 dark:text-gray-400 text-sm">Profesjonalne zdjęcia z balów studniówkowych.</p>
+          <p class="text-gray-600 dark:text-gray-400 text-sm">Zdjęcia z balów studniówkowych.</p>
         </a>
         <a href="/oferta/video-eventowe" class="group block bg-gray-50 dark:bg-gray-800 rounded-lg p-6 border border-gray-200 dark:border-gray-700 hover:border-blue-500 dark:hover:border-blue-400 transition-colors">
           <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-2 group-hover:text-blue-600 dark:group-hover:text-blue-400">Wideo eventowe</h3>
@@ -122,7 +115,7 @@ const metadata = {
         </a>
         <a href="/oferta/zdjecia-live" class="group block bg-gray-50 dark:bg-gray-800 rounded-lg p-6 border border-gray-200 dark:border-gray-700 hover:border-blue-500 dark:hover:border-blue-400 transition-colors">
           <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-2 group-hover:text-blue-600 dark:group-hover:text-blue-400">Zdjęcia live</h3>
-          <p class="text-gray-600 dark:text-gray-400 text-sm">Zdjęcia w czasie rzeczywistym — idealne do social media.</p>
+          <p class="text-gray-600 dark:text-gray-400 text-sm">Zdjęcia na social media jeszcze w trakcie imprezy.</p>
         </a>
       </div>
     </div>

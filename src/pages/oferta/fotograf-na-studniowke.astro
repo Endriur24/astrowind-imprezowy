@@ -11,11 +11,11 @@ import studniowkiCover from '~/assets/images/covers/studniowki_cover.jpg';
 import { createOfferPageGraph, siteUrl } from '~/utils/schema';
 
 const faqData = [
-  { question: "Ile kosztuje fotograf na studniówkę?", answer: "Cena fotografa na studniówkę zależy od wybranego pakietu. Oferujemy pakiety od <strong>Podstawowego</strong> (1 fotograf, 500 zdjęć, 5h reportażu) po pakiet <strong>Imprezowy+</strong> (3+ fotografów, 1500+ zdjęć, ścianka, teledysk wideo). Dokładne wyceny otrzymacie po kontakcie — dopasowujemy ofertę do Waszych potrzeb i budżetu." },
-  { question: "Jak szybko otrzymamy zdjęcia ze studniówki?", answer: "Standardowy czas dostarczenia zdjęć ze studniówki to <strong>5-7 dni roboczych</strong>. Istnieje możliwość szybszego oddania w <strong>72h lub 24h</strong>. Oferujemy również usługę <strong>live edit</strong>, gdzie zdjęcia oddawane są jeszcze w trakcie trwania wydarzenia." },
-  { question: "Czy retuszujecie zdjęcia ze studniówki?", answer: "Tak! W przeciwieństwie do większości fotografów na rynku, my <strong>retuszujemy wszystkie zdjęcia</strong> ze studniówek. Wiemy, że studniówkę ma się tylko raz, dlatego chcemy, żebyście wyglądali na zdjęciach jak najlepiej." },
-  { question: "Czy oferujecie wideo na studniówkę?", answer: "Tak! W pakiecie <strong>Imprezowy+</strong> teledysk wideo jest wliczony. W pozostałych pakietach można go dodać jako opcję dodatkową. Oferujemy również <a href=\"/oferta/video-eventowe\" class=\"text-blue-600 dark:text-blue-400 hover:underline\">film na studniówkę</a> — materiał nagrany wcześniej, który pokażecie podczas części artystycznej." },
-  { question: "Na jakim terenie fotografujecie studniówki?", answer: "Studniówki fotografujemy najczęściej na terenie <strong>Krakowa</strong> i województwa <strong>małopolskiego</strong>, ale dojeżdżamy również na terenie <strong>podkarpackiego</strong>, <strong>śląskiego</strong>, <strong>świętokrzyskiego</strong> oraz <strong>całej Polski</strong>. Jeśli tego wymaga wydarzenie — dojedziemy lub dolecimy, gdzie trzeba!" },
+  { question: "Ile kosztuje fotograf na studniówkę?", answer: "Cena fotografa na studniówkę zależy od wybranego pakietu. Oferujemy pakiety od <strong>Podstawowego</strong> (1 fotograf, 500 zdjęć, 5h reportażu) po pakiet <strong>Imprezowy+</strong> (3+ fotografów, 1500+ zdjęć, ścianka, teledysk wideo). Napiszcie do nas, a przygotujemy wycenę pod Wasz budżet." },
+  { question: "Jak szybko otrzymamy zdjęcia ze studniówki?", answer: "Zdjęcia ze studniówki oddajemy standardowo w <strong>5 dni</strong>. Inny termin, także <strong>72h lub 24h</strong>, możemy ustalić. Oferujemy również usługę <strong>live edit</strong>, gdzie zdjęcia oddawane są jeszcze w trakcie trwania wydarzenia." },
+  { question: "Czy retuszujecie zdjęcia ze studniówki?", answer: "Tak, <strong>retuszujemy wszystkie zdjęcia</strong> ze studniówek. Ma się ją tylko raz, więc chcemy, żebyście dobrze na nich wyglądali." },
+  { question: "Czy oferujecie wideo na studniówkę?", answer: "Tak. W pakiecie <strong>Imprezowy+</strong> teledysk wideo jest w cenie, a do pozostałych możecie go dokupić. Oferujemy również <a href=\"/oferta/video-eventowe\" class=\"text-blue-600 dark:text-blue-400 hover:underline\">film na studniówkę</a>, czyli materiał nagrany wcześniej, który pokażecie podczas części artystycznej." },
+  { question: "Na jakim terenie fotografujecie studniówki?", answer: "Najczęściej w <strong>Krakowie</strong> i <strong>Małopolsce</strong>, ale dojeżdżamy też na <strong>Podkarpacie</strong> i <strong>Śląsk</strong>, w <strong>Świętokrzyskie</strong> i dalej, w całej <strong>Polsce</strong>." },
 ];
 
 const faqSchemaItems = faqData.map(q => ({ name: q.question, acceptedAnswer: { text: q.answer } }));
@@ -72,7 +72,7 @@ const metadata = {
       Fotograf na Studniówkę i Komers w Krakowie
     </Fragment>
     <Fragment slot="subtitle">
-      Profesjonalna <strong>fotografia studniówkowa w Krakowie</strong> — retusz w cenie, zdjęcia grupowe klas, ścianka, teledysk wideo. Pakiety od 1 do 3+ fotografów.
+      <strong>Fotografia studniówkowa w Krakowie</strong>: retusz w cenie, zdjęcia grupowe klas, ścianka, teledysk wideo. Pakiety od 1 do 3+ fotografów.
     </Fragment>
   </Hero>
 
@@ -81,13 +81,10 @@ const metadata = {
     <div class="container px-4 mx-auto">
       <h2 class="text-3xl font-bold text-gray-900 dark:text-white mb-6 text-center">Fotografia studniówkowa w Krakowie</h2>
       <p class="text-gray-600 dark:text-gray-400 text-lg leading-relaxed max-w-3xl mx-auto mb-6 text-center">
-        Szukasz <strong>fotografa na studniówkę w Krakowie</strong>? Jesteś w dobrym miejscu! Specjalizujemy się w <strong>fotografii studniówkowej</strong> — uwieczniamy ten wyjątkowy wieczór pełen emocji, radości i pożegnania ze szkołą. Nasza ekipa to młodzi, energiczni fotografowie, którzy czują studniówkowy klimat i wiedzą, jak uchwycić najlepsze momenty.
-      </p>
-      <p class="text-gray-600 dark:text-gray-400 text-lg leading-relaxed max-w-3xl mx-auto mb-6 text-center">
-        W naszej ofercie studniówkowej znajdziecie <strong>pakiety od 1 do 3+ fotografów</strong>, ze zdjęciami grupowymi klas, <strong>ścianką fotograficzną</strong>, <strong>teledyskiem wideo</strong> i wieloma opcjami dodatkowymi. Wszystkie pakiety zawierają <strong>retusz zdjęć w cenie</strong> — w przeciwieństwie do większości fotografów na rynku.
+        Nasza ekipa jest młoda i czuje studniówkowy klimat. Fotografujemy studniówki głównie w <strong>Krakowie</strong> i <strong>Małopolsce</strong>, a dojeżdżamy też na Podkarpacie i Śląsk, w Świętokrzyskie i dalej, w całej Polsce.
       </p>
       <p class="text-gray-600 dark:text-gray-400 text-lg leading-relaxed max-w-3xl mx-auto text-center">
-        Studniówki fotografujemy głównie na terenie <strong>Krakowa</strong> i województwa <strong>małopolskiego</strong>, ale dojeżdżamy również na terenie <strong>podkarpackiego</strong>, <strong>śląskiego</strong>, <strong>świętokrzyskiego</strong> oraz <strong>całej Polski</strong>.
+        Do wyboru macie <strong>pakiety od 1 do 3+ fotografów</strong>. W każdym są zdjęcia grupowe klas i <strong>retusz w cenie</strong>, a w największym także <strong>ścianka</strong> i <strong>teledysk wideo</strong>.
       </p>
     </div>
   </section>
@@ -102,15 +99,15 @@ const metadata = {
       <div class="max-w-4xl mx-auto space-y-8">
         <div>
           <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-3">Sprawdź portfolio fotografa</h3>
-          <p class="text-lg text-gray-600 dark:text-gray-400">Po pierwsze, ważne jest, aby sprawdzić portfolio potencjalnego fotografa. Przeglądając jego wcześniejsze prace, można ocenić jego styl i umiejętności. To pozwoli określić, czy jego prace po prostu wam odpowiadają. Starannie przeglądając portfolio, można również zidentyfikować, czy fotograf posiada doświadczenie w fotografowaniu imprez okolicznościowych, takich jak studniówki. Ponadto warto zaglądnąć do przykładowych realizacji również z innych dziedzin, często będzie to fotografia ślubna, klubowa, reklamowa czy jeszcze inna.</p>
+          <p class="text-lg text-gray-600 dark:text-gray-400">Przejrzyjcie wcześniejsze zdjęcia fotografa i sprawdźcie, czy podoba Wam się jego styl. Zobaczcie, czy robił już studniówki albo podobne imprezy. Warto też zaglądnąć do realizacji z innych dziedzin: ślubnych, klubowych czy reklamowych.</p>
         </div>
         <div>
           <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-3">Dobry kontakt to podstawa</h3>
-          <p class="text-lg text-gray-600 dark:text-gray-400">Kolejnym super ważnym aspektem jest komunikacja. Studniówka to przede wszystkim dobra zabawa i ważne abyście Wy dobrze czuli się w obecności swoich fotografów. Potrzebne jest do tego trochę zaufania jak również ekipa foto/video musi czuć ten studniówkowy nastrój. Dobry fotograf powinien być otwarty na Wasze sugestie i pytania oraz służyć radą na przykład w kwestii tego jak wykonać zdjęcia grupowe. Dlatego warto spotkać się z fotografem osobiście lub przynajmniej przeprowadzić rozmowę telefoniczną, aby omówić szczegóły związane z planem studniówki i wyrazić swoje oczekiwania.</p>
+          <p class="text-lg text-gray-600 dark:text-gray-400">Studniówka to dobra zabawa, więc ważne, żebyście dobrze czuli się przy swoich fotografach. Spotkajcie się z nimi albo chociaż zadzwońcie. Obgadacie plan wieczoru, swoje oczekiwania i to, jak zrobić zdjęcia grupowe.</p>
         </div>
         <div>
           <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-3">Przejrzysty cennik</h3>
-          <p class="text-lg text-gray-600 dark:text-gray-400">Fotografia studniówkowa może być wyceniana na różne sposoby. Jedni fotografowie przedstawiają wyceny w przeliczeniu na osobę a inni tak jak my oferują pakiety oparte na ilości fotografów dostarczających daną ilość zdjęć. W naszej ocenie jest to bardziej sprawiedliwa wycena zdjęć studniówkowych natomiast zdajemy sobie sprawę, że oferta przedstawiona w ten sposób może być na początku dla was nieco kłopotliwa dlatego w razie wątpliwości zapraszamy do kontaktu.</p>
+          <p class="text-lg text-gray-600 dark:text-gray-400">Jedni fotografowie podają cenę za osobę, inni, tak jak my, mają pakiety oparte na liczbie fotografów i zdjęć. Naszym zdaniem to sprawiedliwsze, ale wiemy, że na początku może być trochę kłopotliwe. W razie wątpliwości piszcie.</p>
         </div>
       </div>
     </div>
@@ -126,16 +123,16 @@ const metadata = {
       </div>
       <div class="max-w-4xl mx-auto space-y-8">
         <div>
-          <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-3">Średni czas oczekiwania na zdjęcia</h3>
-          <p class="text-lg text-gray-600 dark:text-gray-400">Doskonale zdajemy sobie sprawę z tego, jak ważną rolę ma dla Was czas przekazania zdjęć. Staramy się pracować sprawnie i szybko, jednocześnie zachowując najwyższą możliwą jakość. W przypadku zdjęć ze studniówek standardowy czas dostarczenia zdjęć to zazwyczaj 5-7 dni roboczych. Mamy również w ofercie możliwość wykonania tzw. zdjęć live - wtedy zabieramy ze sobą na lokację fotoedytora.</p>
+          <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-3">Czas oczekiwania na zdjęcia</h3>
+          <p class="text-lg text-gray-600 dark:text-gray-400">Wiemy, że czekacie na zdjęcia. Ze studniówek oddajemy je standardowo w 5 dni, a inny termin możemy ustalić. Możecie też zamówić zdjęcia live, wtedy zabieramy ze sobą fotoedytora.</p>
         </div>
         <div>
           <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-3">Retuszujemy zdjęcia!</h3>
-          <p class="text-lg text-gray-600 dark:text-gray-400">Wielu fotografów na polskim rynku nie wykonuje retuszu skóry na zdjęciach reportażowych. Dlaczego? Ponieważ retusz zabiera dużo czasu, a obrobione w ten sposób zdjęcia sporo przestrzeni dyskowej. My jednak idziemy pod prąd tego nurtu i retuszujemy wszystkie zdjęcia z Waszych studniówek! Robimy to, ponieważ wiemy, że jest to dla Was ważne - w końcu studniówkę ma się tylko raz!</p>
+          <p class="text-lg text-gray-600 dark:text-gray-400">Retusz skóry zabiera dużo czasu i miejsca na dysku, dlatego wielu fotografów pomija go w reportażu. My idziemy pod prąd i retuszujemy wszystkie zdjęcia z Waszych studniówek. W końcu studniówkę ma się tylko raz!</p>
         </div>
         <div>
           <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-3">Gdzie działamy</h3>
-          <p class="text-lg text-gray-600 dark:text-gray-400">Naszym rodzimym miastem jest Kraków dlatego najczęściej fotografujemy na terenie województwa małopolskiego, podkarpackiego, śląskiego oraz świętokrzyskiego jednak dojeżdżamy na terenie całej Polski, a jeśli tego wymaga wydarzenie - dojedziemy lub dolecimy gdzie trzeba!</p>
+          <p class="text-lg text-gray-600 dark:text-gray-400">Jesteśmy z Krakowa, więc najczęściej pracujemy w Małopolsce i sąsiednich województwach. Jeśli Wasza studniówka jest dalej, dojedziemy lub dolecimy, gdzie trzeba!</p>
         </div>
       </div>
     </div>
@@ -155,7 +152,7 @@ const metadata = {
     <div class="container px-4 mx-auto">
       <div class="text-center mb-12">
         <h2 class="text-3xl font-bold text-gray-900 dark:text-white mb-4">Oferta</h2>
-        <p class="text-lg text-gray-600 dark:text-gray-400 max-w-2xl mx-auto">Przyszedł czas na naszą ofertę. Wybierzcie pakiet, który odpowiada Waszym oczekiwaniom albo skontaktujcie się z nami w celu ułożenia lub dopasowania pakietu specjalnie dla Was!</p>
+        <p class="text-lg text-gray-600 dark:text-gray-400 max-w-2xl mx-auto">Wybierzcie pakiet albo napiszcie do nas, a ułożymy go specjalnie dla Was!</p>
       </div>
       <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
         <div class="bg-gray-50 dark:bg-gray-800 p-8 rounded-lg">
@@ -210,7 +207,7 @@ const metadata = {
       <div class="mt-12">
         <h4 class="text-2xl font-bold text-center text-gray-900 dark:text-white mb-6">Opcje dodatkowe</h4>
         <div class="max-w-4xl mx-auto">
-          <p class="text-lg text-gray-600 dark:text-gray-400 mb-6 text-center">Oprócz podstawowego zakresu, do pakietów można dobrać opcje dodatkowe. Istnieje również możliwość skomponowania oferty od podstaw bazując na Waszych oczekiwaniach i konkretnych wytycznych.</p>
+          <p class="text-lg text-gray-600 dark:text-gray-400 mb-6 text-center">Do pakietu możecie dobrać opcje dodatkowe albo ułożyć z nami ofertę od podstaw.</p>
           <ul class="grid grid-cols-1 md:grid-cols-2 gap-4 text-lg">
             <li>• dodatkowy fotograf, czyli +500 zdjęć</li>
             <li>• ścianka - zdjęcia na jednolitym lub zaaranżowanym tle</li>
@@ -219,7 +216,7 @@ const metadata = {
             <li>• film na studniówkę - materiał nagrany wcześniej, który pokażecie podczas części artystycznej wydarzenia</li>
             <li>• nagrania / zdjęcia drona - np. jako dodatek do teledysku wideo albo zdjęcia grupowe w plenerze</li>
             <li>• fotobudka</li>
-            <li>• <a href="/oferta/mobilne-studio-fotograficzne" class="text-blue-600 dark:text-blue-400 hover:underline">mobilne studio fotograficzne</a> — premium alternatywa z profesjonalnym fotografem i wydrukiem 1:1</li>
+            <li>• <a href="/oferta/mobilne-studio-fotograficzne" class="text-blue-600 dark:text-blue-400 hover:underline">mobilne studio fotograficzne</a> - portrety robi fotograf, a wydruk odbieracie na miejscu</li>
           </ul>
         </div>
       </div>
@@ -239,7 +236,7 @@ const metadata = {
       <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-4xl mx-auto">
         <a href="/oferta/fotograf-na-urodziny-krakow" class="group block bg-gray-50 dark:bg-gray-800 rounded-lg p-6 border border-gray-200 dark:border-gray-700 hover:border-blue-500 dark:hover:border-blue-400 transition-colors">
           <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-2 group-hover:text-blue-600 dark:group-hover:text-blue-400">Fotograf na urodziny</h3>
-          <p class="text-gray-600 dark:text-gray-400 text-sm">Profesjonalna fotografia na urodziny, 18-tki i imprezy prywatne.</p>
+          <p class="text-gray-600 dark:text-gray-400 text-sm">Zdjęcia z urodzin, 18-tek i imprez prywatnych.</p>
         </a>
         <a href="/oferta/zdjecia-live" class="group block bg-gray-50 dark:bg-gray-800 rounded-lg p-6 border border-gray-200 dark:border-gray-700 hover:border-blue-500 dark:hover:border-blue-400 transition-colors">
           <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-2 group-hover:text-blue-600 dark:group-hover:text-blue-400">Zdjęcia live</h3>
@@ -259,7 +256,7 @@ const metadata = {
       Zapraszamy do kontaktu!
     </Fragment>
     <Fragment slot="subtitle">
-      Jeżeli nasza oferta przypadła Wam do gustu i chcecie nawiązać z nami współpracę - piszcie śmiało! W wiadomości opiszcie swoje oczekiwania i krótko wydarzenie, czas jego trwania, godzinę rozpoczęcia (jeśli już jest znana) oraz inne ważne detale.
+      Podoba Wam się nasza oferta? Piszcie śmiało! Podajcie czas trwania imprezy, godzinę rozpoczęcia (jeśli już ją znacie) i to, na czym Wam zależy.
     </Fragment>
   </Contact>  
   <!-- Contact Form -->

@@ -8,17 +8,17 @@ import { createOfferPageGraph, siteUrl } from '~/utils/schema';
 import eventowyCover from '~/assets/images/covers/eventowy_cover.jpg';
 
 const faqData = [
-  { question: "Ile kosztuje fotograf eventowy w Krakowie?", answer: "Fotograf eventowy w Krakowie pobiera zazwyczaj od <strong>200 do 600 zł za godzinę</strong>. Stawka dzienna dla wydarzeń trwających 8–10 godzin może wynosić od 2 000 do 5 000 zł, w zależności od doświadczenia i zakresu usług. Nasze pakiety zawierają retusz zdjęć w cenie." },
-  { question: "Jak szybko otrzymam zdjęcia z eventu?", answer: "Standardowy czas dostarczenia zdjęć z eventów firmowych to <strong>5-7 dni roboczych</strong>. Istnieje możliwość szybszego oddania w <strong>72h lub 24h</strong>. Oferujemy również usługę <strong>live edit</strong>, gdzie zdjęcia oddawane są jeszcze w trakcie trwania wydarzenia." },
-  { question: "Czy retuszujecie zdjęcia z eventów firmowych?", answer: "Tak! W przeciwieństwie do wielu fotografów eventowych, my <strong>retuszujemy wszystkie zdjęcia</strong> w cenie usługi. Wiemy, jak ważny jest dobry wygląd osób na zdjęciach biznesowych przeznaczonych do promocji na LinkedIn, Facebooku czy Instagramie." },
-  { question: "Na jakim terenie fotografujecie eventy?", answer: "Eventy firmowe fotografujemy głównie na terenie <strong>Krakowa</strong>, <strong>Tarnowa</strong>, <strong>Rzeszowa</strong>, <strong>Warszawy</strong>, <strong>Katowic</strong> oraz <strong>Kielc</strong>, ale dojeżdżamy na terenie całej Polski. Realizujemy również reportaże poza granicami kraju." },
+  { question: "Ile kosztuje fotograf eventowy w Krakowie?", answer: "Fotograf eventowy w Krakowie pobiera zazwyczaj od <strong>200 do 600 zł za godzinę</strong>. Stawka dzienna dla wydarzeń trwających 8–10 godzin wynosi <strong>od 2 000 zł</strong>, w zależności od doświadczenia i zakresu usług. Nasze pakiety zawierają retusz zdjęć w cenie." },
+  { question: "Jak szybko otrzymam zdjęcia z eventu?", answer: "Zdjęcia z eventów firmowych oddajemy standardowo w <strong>5 dni</strong>. Inny termin, także <strong>72h lub 24h</strong>, możemy ustalić. Oferujemy również usługę <strong>live edit</strong>, gdzie zdjęcia oddawane są jeszcze w trakcie trwania wydarzenia." },
+  { question: "Czy retuszujecie zdjęcia z eventów firmowych?", answer: "Tak, <strong>retuszujemy wszystkie zdjęcia</strong> w cenie usługi. Możesz je od razu publikować na LinkedIn, Facebooku czy Instagramie." },
+  { question: "Na jakim terenie fotografujecie eventy?", answer: "Głównie w <strong>Krakowie</strong>, <strong>Tarnowie</strong>, <strong>Rzeszowie</strong>, <strong>Warszawie</strong>, <strong>Katowicach</strong> i <strong>Kielcach</strong>. Dojeżdżamy też w całej Polsce i za granicę." },
 ];
 
 const faqSchemaItems = faqData.map(q => ({ name: q.question, acceptedAnswer: { text: q.answer } }));
 
 const schema = createOfferPageGraph({
   serviceName: "Fotograf Eventowy Kraków",
-  serviceDescription: "Fotografujemy na eventach firmowych: urodziny firmy, otwarcia biur, szkolenia, wyjazdy integracyjne. Retusz w cenie, dostawa 24-72h.",
+  serviceDescription: "Fotografujemy na eventach firmowych: urodziny firmy, otwarcia biur, szkolenia, wyjazdy integracyjne. Retusz w cenie, zdjęcia w 5 dni.",
   serviceUrl: `${siteUrl}/oferta/fotograf-eventowy-krakow`,
   faqItems: faqSchemaItems,
   breadcrumbItems: [
@@ -30,14 +30,14 @@ const schema = createOfferPageGraph({
 
 const metadata = {
   title: 'Fotograf Eventowy Kraków — Zdjęcia z Eventów Firmowych | Retusz w Cenie',
-  description: 'Profesjonalny fotograf eventowy w Krakowie. Zdjęcia z eventów firmowych: urodziny firmy, otwarcia biur, szkolenia, integracje. Retusz w cenie, dostawa 24-72h. Sprawdź ofertę!',
+  description: 'Profesjonalny fotograf eventowy w Krakowie. Zdjęcia z eventów firmowych: urodziny firmy, otwarcia biur, szkolenia, integracje. Retusz w cenie, zdjęcia w 5 dni. Sprawdź ofertę!',
   canonical: 'https://imprezowyfotograf.pl/oferta/fotograf-eventowy-krakow',
   openGraph: {
     url: 'https://imprezowyfotograf.pl/oferta/fotograf-eventowy-krakow',
     locale: 'pl_PL',
     type: 'website',
     title: 'Fotograf Eventowy Kraków — Zdjęcia z Eventów Firmowych',
-    description: 'Profesjonalny fotograf eventowy w Krakowie. Retusz w cenie, dostawa 24-72h. Zdjęcia z eventów firmowych, szkoleń, integracji.',
+    description: 'Profesjonalny fotograf eventowy w Krakowie. Retusz w cenie, zdjęcia w 5 dni. Zdjęcia z eventów firmowych, szkoleń, integracji.',
   },
   twitter: {
     cardType: 'summary_large_image',
@@ -70,21 +70,15 @@ const metadata = {
       Fotograf na Event Firmowy w Krakowie
     </Fragment>
     <Fragment slot="subtitle">
-      Profesjonalna <strong>fotografia eventowa w Krakowie</strong> — dokumentujemy wydarzenia firmowe od integracji po bankiety. <strong>Retusz w cenie</strong>, dostarczamy zdjęcia nawet w 24-72h.
+      <strong>Fotografia eventowa w Krakowie</strong>: integracje, szkolenia, jubileusze i bankiety. <strong>Retusz w cenie</strong>, zdjęcia standardowo w 5 dni.
     </Fragment>
   </Hero>
 
   <section class="py-16 bg-gray-50 dark:bg-gray-800">
     <div class="container px-4 mx-auto">
       <h2 class="text-3xl font-bold text-gray-900 dark:text-white mb-6 text-center">Fotografia eventowa w Krakowie</h2>
-      <p class="text-gray-600 dark:text-gray-400 text-lg leading-relaxed max-w-3xl mx-auto mb-6 text-center">
-        Szukasz <strong>fotografa na event firmowy w Krakowie</strong>? Specjalizujemy się w <strong>fotografii eventowej</strong> — dokumentujemy urodziny firmy, otwarcia nowych oddziałów, szkolenia pracowników, wyjazdy integracyjne, bankiety i wiele innych wydarzeń firmowych. Do każdego zapytania podchodzimy indywidualnie, dostosowując styl i zakres usług do specyfiki wydarzenia.
-      </p>
-      <p class="text-gray-600 dark:text-gray-400 text-lg leading-relaxed max-w-3xl mx-auto mb-6 text-center">
-        Nasze <strong>zdjęcia z eventów w Krakowie</strong> charakteryzują się profesjonalnym retuszem w cenie usługi — wiemy, jak ważny jest dobry wygląd osób na fotografiach przeznaczonych do publikacji na LinkedIn, Facebooku czy Instagramie. Standardowy czas dostarczenia materiałów to od <strong>24 do 72 godzin</strong> od zakończenia wydarzenia.
-      </p>
       <p class="text-gray-600 dark:text-gray-400 text-lg leading-relaxed max-w-3xl mx-auto text-center">
-        Eventy firmowe fotografujemy głównie na terenie <strong>Krakowa</strong>, <strong>Tarnowa</strong>, <strong>Rzeszowa</strong>, <strong>Warszawy</strong>, <strong>Katowic</strong> oraz <strong>Kielc</strong>, ale dojeżdżamy na terenie <strong>całej Polski</strong>. Zdarza nam się również realizować reportaże poza granicami kraju.
+        Fotografujemy <strong>eventy firmowe</strong>: urodziny firmy, otwarcia biur i oddziałów, szkolenia, prelekcje, wyjazdy integracyjne i bankiety. Pracujemy głównie w <strong>Krakowie</strong>, Tarnowie, Rzeszowie, Warszawie, Katowicach i Kielcach. Dojeżdżamy też w inne miejsca w Polsce i za granicę.
       </p>
     </div>
   </section>
@@ -92,13 +86,12 @@ const metadata = {
   <section class="py-16 bg-white dark:bg-gray-900">
     <div class="container px-4 mx-auto">
       <div class="prose prose-lg dark:prose-invert max-w-none">
-        <h2>Twoja firma organizuje urodziny, otwarcie biura, szkolenie lub wyjazd integracyjny? Zapraszamy do współpracy!</h2>
-        <p>Oprócz konferencji i różnego rodzaju wydarzeń branżowych i międzybranżowych fotografujemy również eventy organizowane wewnątrz firm - urodziny firmy lub oddziału, otwarcie nowego biura, kursy, szkolenia, prelekcje i wykłady dla pracowników, a także wyjazdy integracyjne i wiele, wiele innych. Ze względu na duże zróżnicowanie tego typu wydarzeń, do każdego zapytania podchodzimy indywidualnie.</p>
-        <p>Czas dostarczenia zdjęć również zależy od typu wydarzenia i zawsze jest możliwość dostosowania go do konkretnych wytycznych i oczekiwań klienta. Zwykle oddajemy zdjęcia w ciągu 24 do 72 godzin od zakończenia wydarzenia.</p>
-        <p>Niewielu fotografów retuszuje skórę osób na zdjęciach eventowych, poniewaź retusz zabiera sporo czasu. My jednak wiemy jak ważny jest dobry wygląd osób na naszych zdjęciach i dlatego <strong>retuszujemy wszystkie zdjęcia</strong>!</p>
-        <p>Eventy firmowe fotografujemy zwykle na terenie <strong>Krakowa</strong>, <strong>Tarnowa</strong>, <strong>Rzeszowa</strong>, <strong>Warszawy</strong>, <strong>Katowic</strong> oraz <strong>Kielc</strong>, ale dojeżdżamy na terenie całej <strong>Polski</strong>. Zdarza nam się również realizować reportaże poza granicami kraju. Miejsce nie ma dla nas znaczenia - dojedziemy lub doleci my tam, gdzie trzeba.</p>
-        <p>Chcesz zapewnić uczestnikom pamiątkowe portrety? Zamów <a href="/oferta/mobilne-studio-fotograficzne">mobilne studio fotograficzne na event</a> z oświetleniem studyjnym i wydrukami na miejscu jako uzupełnienie reportażu.</p>
-        <p><strong>Nagrywamy także filmy!</strong> Oprócz reportażu fotograficznego w ofercie mamy również <strong>relacje wideo</strong>, <strong>teledyski</strong>, <strong>spoty promocyjne</strong>, <strong>rejestrację wywiadów i wypowiedzi</strong>, <strong>streaming live</strong> i inne formy filmowe. Zapraszamy do kontaktu!</p>
+        <h2>Fotograf na imprezę firmową: jak pracujemy</h2>
+        <p>W zapytaniu opisz przebieg wydarzenia i napisz, do czego potrzebujesz zdjęć. Na tej podstawie dobierzemy zakres i przygotujemy wycenę.</p>
+        <p>Zdjęcia oddajemy standardowo w <strong>5 dni</strong> od zakończenia wydarzenia, a inny termin możemy ustalić.</p>
+        <p><strong>Retuszujemy wszystkie zdjęcia</strong> w cenie usługi, łącznie z retuszem skóry. Twoi ludzie trafią potem na firmowy LinkedIn, Facebooka czy Instagram i powinni dobrze na nich wyglądać.</p>
+        <p>Do reportażu możesz dołożyć <a href="/oferta/mobilne-studio-fotograficzne">mobilne studio fotograficzne na event</a>. Goście dostaną portrety przy świetle studyjnym i wydruki na miejscu.</p>
+        <p><strong>Nagrywamy też filmy</strong>: relacje, teledyski, spoty promocyjne i wywiady. Realizujemy również <strong>streaming live</strong>.</p>
       </div>
     </div>
   </section>
@@ -114,11 +107,11 @@ const metadata = {
       <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-4xl mx-auto">
         <a href="/oferta/fotograf-na-konferencje-krakow" class="group block bg-gray-50 dark:bg-gray-800 rounded-lg p-6 border border-gray-200 dark:border-gray-700 hover:border-blue-500 dark:hover:border-blue-400 transition-colors">
           <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-2 group-hover:text-blue-600 dark:group-hover:text-blue-400">Fotograf na konferencję</h3>
-          <p class="text-gray-600 dark:text-gray-400 text-sm">Profesjonalna dokumentacja konferencji i kongresów branżowych.</p>
+          <p class="text-gray-600 dark:text-gray-400 text-sm">Zdjęcia z konferencji i kongresów branżowych.</p>
         </a>
         <a href="/oferta/zdjecia-live" class="group block bg-gray-50 dark:bg-gray-800 rounded-lg p-6 border border-gray-200 dark:border-gray-700 hover:border-blue-500 dark:hover:border-blue-400 transition-colors">
           <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-2 group-hover:text-blue-600 dark:group-hover:text-blue-400">Zdjęcia live</h3>
-          <p class="text-gray-600 dark:text-gray-400 text-sm">Zdjęcia z eventu w czasie rzeczywistym — idealne do social media.</p>
+          <p class="text-gray-600 dark:text-gray-400 text-sm">Zdjęcia na social media jeszcze w trakcie eventu.</p>
         </a>
         <a href="/oferta/video-eventowe" class="group block bg-gray-50 dark:bg-gray-800 rounded-lg p-6 border border-gray-200 dark:border-gray-700 hover:border-blue-500 dark:hover:border-blue-400 transition-colors">
           <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-2 group-hover:text-blue-600 dark:group-hover:text-blue-400">Wideo eventowe</h3>

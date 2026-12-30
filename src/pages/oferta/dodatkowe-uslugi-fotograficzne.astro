@@ -8,10 +8,10 @@ import { createOfferPageGraph, siteUrl } from '~/utils/schema';
 import dodatkoweUslugiCover from '~/assets/images/covers/dodatkowe_uslugi_cover.jpg';
 
 const faqData = [
-  { question: "Co to jest ścianka fotograficzna live?", answer: "Ścianka fotograficzna live to usługa, w której zdjęcia robione na jednolitym lub zaaranżowanym tle są przesyłane na udostępniony serwer <strong>w czasie rzeczywistym</strong>. Dzięki temu goście mogą pobierać i udostępniać swoje zdjęcia niemal natychmiast — idealne rozwiązanie na eventy firmowe i imprezy okolicznościowe." },
-  { question: "Czy oferujecie zdjęcia z drona?", answer: "Tak! Oferujemy zarówno <strong>zdjęcia, jak i nagrania wideo z drona</strong>. Ujęcia z lotu ptaka świetnie sprawdzają się jako dodatek do teledysku eventowego, przy dokumentacji wyjazdów integracyjnych, czy przy zdjęciach grupowych w plenerze." },
-  { question: "Czy możecie zorganizować fotobudkę na imprezie?", answer: "Tak, w naszej ofercie znajduje się <strong>fotobudka</strong> — świetna atrakcja na studniówki, urodziny, eventy firmowe i imprezy okolicznościowe. Goście mogą robić sobie pamiątkowe zdjęcia w nietuzinkowych oprawach. Jeśli szukasz czegoś bardziej ekskluzywnego, sprawdź nasze <a href='/oferta/mobilne-studio-fotograficzne' class='text-blue-600 dark:text-blue-400 hover:underline'>mobilne studio fotograficzne</a> — profesjonalny fotograf zamiast automatu, zdjęcia 1:1 tylko dla osoby na fotografii i wydruk na miejscu." },
-  { question: "Jakie nietypowe usługi fotograficzne oferujecie?", answer: "Oprócz standardowych usług oferujemy m.in.: <strong>nagrania kamerą VHS</strong>, <strong>zdjęcia na błonie filmowej</strong> (średni format), <strong>zdjęcia instant</strong> (Instax), <strong>flip book</strong>, a także profesjonalny <strong>streaming wideo live</strong> do internetu. Zachęcamy do wcześniejszego zamawiania ze względu na ograniczoną dostępność sprzętu." },
+  { question: "Co to jest ścianka fotograficzna live?", answer: "Robimy zdjęcia na jednolitym lub zaaranżowanym tle i od razu przesyłamy je na udostępniony serwer. Goście pobierają je <strong>jeszcze podczas imprezy</strong>." },
+  { question: "Czy oferujecie zdjęcia z drona?", answer: "Tak, robimy z drona <strong>zdjęcia i nagrania wideo</strong>. Przydają się w teledysku, relacji z wyjazdu integracyjnego i przy zdjęciach grupowych w plenerze." },
+  { question: "Czy możecie zorganizować fotobudkę na imprezie?", answer: "Tak, <strong>fotobudkę</strong> możesz zamówić na studniówkę, urodziny lub event firmowy. Jeśli wolisz, żeby zdjęcia robił fotograf, sprawdź nasze <a href='/oferta/mobilne-studio-fotograficzne' class='text-blue-600 dark:text-blue-400 hover:underline'>mobilne studio fotograficzne</a> z wydrukiem na miejscu." },
+  { question: "Jakie nietypowe usługi fotograficzne oferujecie?", answer: "Mamy <strong>nagrania kamerą VHS</strong>, <strong>zdjęcia na błonie filmowej</strong> (średni format), <strong>zdjęcia instant</strong> (Instax) i <strong>flip book</strong>. Sprzętu jest mało, więc zamawiaj z wyprzedzeniem." },
 ];
 
 const faqSchemaItems = faqData.map(q => ({ name: q.question, acceptedAnswer: { text: q.answer } }));
@@ -29,14 +29,14 @@ const schema = createOfferPageGraph({
 });
 
 const metadata = {
-  title: 'Dodatkowe Usługi Fotograficzne — Fotobudka, Drone, Streaming | ImprezowyFotograf',
+  title: 'Dodatkowe Usługi Fotograficzne — Fotobudka, Dron, Streaming | ImprezowyFotograf',
   description: 'Dodatkowe usługi fotograficzne: fotobudka, ścianka fotograficzna live, zdjęcia z drona, streaming wideo, zdjęcia na błonie filmowej, zdjęcia instant. Sprawdź pełną ofertę!',
   canonical: 'https://imprezowyfotograf.pl/oferta/dodatkowe-uslugi-fotograficzne',
   openGraph: {
     url: 'https://imprezowyfotograf.pl/oferta/dodatkowe-uslugi-fotograficzne',
     locale: 'pl_PL',
     type: 'website',
-    title: 'Dodatkowe Usługi Fotograficzne — Fotobudka, Drone, Streaming',
+    title: 'Dodatkowe Usługi Fotograficzne — Fotobudka, Dron, Streaming',
     description: 'Dodatkowe usługi: fotobudka, ścianka fotograficzna live, zdjęcia z drona, streaming wideo, zdjęcia instant.',
   },
   twitter: {
@@ -58,49 +58,29 @@ const metadata = {
       Dodatkowe usługi foto/wideo
     </Fragment>
     <Fragment slot="subtitle">
-      Fotobudka, zdjęcia z drona, ścianka fotograficzna live, zdjęcia instant, streaming i wiele innych. Ożywiamy imprezy niecodziennym podejściem!
+      Fotobudka, zdjęcia z drona, ścianka fotograficzna live, zdjęcia instant i streaming.
     </Fragment>
   </Hero>
 
   <section class="py-16 bg-white dark:bg-gray-900">
     <div class="container px-4 mx-auto">
       <div class="prose prose-lg dark:prose-invert max-w-none">
-        <h2>Dodatkowe usługi fotograficzne — coś więcej niż standardowy reportaż</h2>
-        <p>Szukasz <strong>dodatkowych usług fotograficznych</strong>, które ożywią Twoją imprezę? Oprócz klasycznego reportażu eventowego oferujemy szeroką gamę atrakcji foto i wideo: od <strong>fotobudki na imprezę</strong>, przez <strong>zdjęcia z drona</strong>, aż po <strong>streaming wideo live</strong> i <strong>zdjęcia na błonie filmowej</strong>. Nasze dodatkowe usługi fotograficzne sprawdzają się na weselach, eventach firmowych, studniówkach, urodzinach i wyjazdach integracyjnych.</p>
-
-        <p>Fotograf to człowiek z aparatem cyfrowym. Operator / filmowiec — z cyfrową kamerą. Ale czy zawsze? My pokazujemy, że niekoniecznie! Oprócz standardowego reportażu w naszej ofercie znajdują się trochę mniej lub bardziej oczywiste pozycje, m.in.:</p>
-        <ul>
-          <li><strong>zdjęcia i filmy z drona</strong>,</li>
-          <li><strong>ścianka fotograficzna</strong>, czyli zdjęcia na jednolitym lub zaaranżowanym tle, światło błyskowe lub ciągłe,</li>
-          <li><strong>ścianka fotograficzna „live"</strong> — zdjęcia „w czasie rzeczywistym" na udostępnionym serwerze,</li>
-          <li><strong>ścianka fotograficzna z wydrukiem</strong> — zdjęcia w druku na następny dzień (lub w czasie rzeczywistym),</li>
-          <li><strong>fotoedytor na miejscu</strong> — zdjęcia z wydarzenia „w czasie rzeczywistym" na serwerze,</li>
-          <li><strong>zdjęcia instant</strong> — fotograf z aparatem typu Instax lub możliwość wydruku zdjęć cyfrowych na nośnikach Instax,</li>
-          <li><strong>nagrania kamerą VHS</strong> — specyficzny typ realizacji, bardzo ograniczony ze względu na małą dostępność działającego sprzętu,</li>
-          <li><strong>zdjęcia na błonie filmowej</strong> — również charakterystyczny rodzaj realizacji, także ograniczony ze względu na dostępność działającego sprzętu oraz materiałów światłoczułych,</li>
-          <li><strong>streaming wideo live do internetu</strong> — realizacje live z prelekcji, wykładów, konferencji itp.,</li>
-          <li><strong>fotobudka</strong> — a jeśli wolisz coś bardziej premium, zobacz <a href="/oferta/mobilne-studio-fotograficzne" class="text-blue-600 dark:text-blue-400 hover:underline">studio fotograficzne</a>.</li>
-        </ul>
-        <p>Zachęcamy do kontaktu i wcześniejszego zamawiania tego typu usług ze względu na ograniczenia w dostępności sprzętu, materiałów i zasobów kadrowych.</p>
-
-        <h3>Fotobudka na imprezę — pamiątkowe zdjęcia dla gości</h3>
-        <p><strong>Fotobudka</strong> to jedna z najpopularniejszych atrakcji na studniówki, urodziny, eventy firmowe i imprezy okolicznościowe. Goście mogą robić sobie pamiątkowe zdjęcia w nietuzinkowych oprawach, korzystając z rekwizytów i zaaranżowanego tła. Fotobudka gwarantuje świetną zabawę i unikalne kadry, które na długo zostają w pamięci.</p>
-        <p>Jeśli szukasz czegoś bardziej ekskluzywnego, sprawdź nasze <a href="/oferta/mobilne-studio-fotograficzne" class="text-blue-600 dark:text-blue-400 hover:underline">mobilne studio fotograficzne</a> — profesjonalny fotograf zamiast automatu, zdjęcia 1:1 tylko dla osoby na fotografii i wydruk na miejscu.</p>
-
-        <h3>Zdjęcia i filmy z drona — perspektywa z lotu ptaka</h3>
-        <p><strong>Zdjęcia z drona</strong> to doskonały sposób na uchwycenie skali wydarzenia. Ujęcia z lotu ptaka świetnie sprawdzają się jako dodatek do teledysku eventowego, przy dokumentacji wyjazdów integracyjnych czy przy zdjęciach grupowych w plenerze. Oferujemy zarówno <strong>fotografię z drona</strong>, jak i <strong>nagrania wideo z drona</strong> w wysokiej rozdzielczości.</p>
-
-        <h3>Ścianka fotograficzna live — zdjęcia w czasie rzeczywistym</h3>
-        <p><strong>Ścianka fotograficzna live</strong> to usługa, w której zdjęcia robione na jednolitym lub zaaranżowanym tle są przesyłane na udostępniony serwer <strong>w czasie rzeczywistym</strong>. Dzięki temu goście mogą pobierać i udostępniać swoje zdjęcia niemal natychmiast — idealne rozwiązanie na eventy firmowe, konferencje i imprezy okolicznościowe.</p>
-
-        <h3>Streaming wideo live — profesjonalne transmisje z wydarzeń</h3>
-        <p>Oferujemy <strong>streaming wideo live do internetu</strong> — profesjonalne transmisje z prelekcji, wykładów, konferencji i innych wydarzeń. Zapewniamy pełne zaplecze techniczne, w tym odpowiednie oświetlenie, dźwięk i łączność, aby jakość obrazu i dźwięku była na najwyższym poziomie.</p>
-
-        <h3>Fotografia analogowa — zdjęcia na błonie filmowej, VHS i instant</h3>
-        <p>Dla miłośników nietuzinkowych kadrów oferujemy <strong>zdjęcia na błonie filmowej</strong> (średni format), <strong>zdjęcia instant</strong> (Instax) oraz unikalne <strong>nagrania kamerą VHS</strong>. To doskonały sposób na nadanie imprezie retro klimatu. Ze względu na ograniczoną dostępność sprzętu i materiałów, zachęcamy do wcześniejszego zamawiania tych usług.</p>
-
-        <h3>Kompleksowa obsługa foto i wideo</h3>
-        <p>Wszystkie dodatkowe usługi fotograficzne możemy łączyć ze sobą oraz z naszymi <a href="/oferta/zdjecia-live">zdjęciami live</a>, <a href="/oferta/streaming-video">streamingiem wideo</a> czy <a href="/oferta/video-eventowe">wideo eventowym</a>. Dzięki temu otrzymujesz kompleksową obsługę foto i wideo z jednego źródła — bez konieczności koordynowania wielu podwykonawców.</p>
+        <h2>Dodatkowe usługi fotograficzne na imprezę</h2>
+        <p>Fotograf to człowiek z aparatem cyfrowym, a filmowiec z cyfrową kamerą. Ale czy zawsze? U nas niekoniecznie! Do reportażu z wesela, studniówki, urodzin czy eventu firmowego możesz dołożyć jedną z tych atrakcji.</p>
+        <h3>Fotobudka na imprezę</h3>
+        <p>Goście sami robią sobie zdjęcia, z rekwizytami i na przygotowanym tle. Jeśli wolisz fotografa zamiast automatu, zobacz <a href="/oferta/mobilne-studio-fotograficzne" class="text-blue-600 dark:text-blue-400 hover:underline">mobilne studio fotograficzne</a>. Gość dostaje tam tylko swoje zdjęcia, a wydruk odbiera na miejscu.</p>
+        <h3>Zdjęcia i filmy z drona</h3>
+        <p><strong>Zdjęcia z drona</strong> pokazują, jak duża była impreza. Możemy je dołożyć do teledysku, relacji z wyjazdu integracyjnego albo zdjęcia grupowego w plenerze.</p>
+        <h3>Ścianka fotograficzna, także live i z wydrukiem</h3>
+        <p>Fotografujemy gości na jednolitym lub zaaranżowanym tle, w świetle błyskowym albo ciągłym. Przy <strong>ściance live</strong> zdjęcia trafiają od razu na udostępniony serwer, skąd goście je pobierają. Możemy je też wydrukować, w trakcie imprezy albo na następny dzień.</p>
+        <h3>Fotoedytor na miejscu</h3>
+        <p>Obrabia zdjęcia jeszcze podczas wydarzenia i wrzuca je na serwer. Więcej przeczytasz w ofercie <a href="/oferta/zdjecia-live">zdjęć live</a>.</p>
+        <h3>Streaming wideo live</h3>
+        <p>Transmitujemy do internetu prelekcje, wykłady i konferencje. Przywozimy oświetlenie, dźwięk i łączność. Zobacz ofertę <a href="/oferta/streaming-video">streamingu wideo</a>.</p>
+        <h3>Błona filmowa, VHS i Instax</h3>
+        <p>Robimy <strong>zdjęcia na błonie filmowej</strong> (średni format), <strong>zdjęcia instant</strong> Instaxem i <strong>nagrania kamerą VHS</strong>. Na nośnikach Instax wydrukujemy też zdjęcia cyfrowe. Działającego sprzętu i materiałów światłoczułych jest mało, więc zamawiaj z wyprzedzeniem.</p>
+        <h3>Kilka usług naraz</h3>
+        <p>Wszystko możesz połączyć ze sobą i z <a href="/oferta/video-eventowe">wideo eventowym</a>. Masz wtedy jedną ekipę do zdjęć i filmu.</p>
       </div>
     </div>
   </section>
@@ -116,11 +96,11 @@ const metadata = {
       <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-4xl mx-auto">
         <a href="/oferta/zdjecia-live" class="group block bg-gray-50 dark:bg-gray-800 rounded-lg p-6 border border-gray-200 dark:border-gray-700 hover:border-blue-500 dark:hover:border-blue-400 transition-colors">
           <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-2 group-hover:text-blue-600 dark:group-hover:text-blue-400">Zdjęcia live</h3>
-          <p class="text-gray-600 dark:text-gray-400 text-sm">Zdjęcia z eventu w czasie rzeczywistym — idealne do social media.</p>
+          <p class="text-gray-600 dark:text-gray-400 text-sm">Zdjęcia na social media jeszcze w trakcie eventu.</p>
         </a>
         <a href="/oferta/streaming-video" class="group block bg-gray-50 dark:bg-gray-800 rounded-lg p-6 border border-gray-200 dark:border-gray-700 hover:border-blue-500 dark:hover:border-blue-400 transition-colors">
           <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-2 group-hover:text-blue-600 dark:group-hover:text-blue-400">Streaming wideo</h3>
-          <p class="text-gray-600 dark:text-gray-400 text-sm">Profesjonalne transmisje live z konferencji i wydarzeń.</p>
+          <p class="text-gray-600 dark:text-gray-400 text-sm">Transmisje live z konferencji i wydarzeń.</p>
         </a>
         <a href="/oferta/video-eventowe" class="group block bg-gray-50 dark:bg-gray-800 rounded-lg p-6 border border-gray-200 dark:border-gray-700 hover:border-blue-500 dark:hover:border-blue-400 transition-colors">
           <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-2 group-hover:text-blue-600 dark:group-hover:text-blue-400">Wideo eventowe</h3>

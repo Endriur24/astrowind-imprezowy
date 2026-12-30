@@ -8,10 +8,10 @@ import OfferFaq from '~/components/offer/OfferFaq.astro';
 import { createOfferPageGraph, siteUrl } from '~/utils/schema';
 
 const faqData = [
-  { question: "Ile kosztuje fotograf ślubny last minute?", answer: "Fotograf ślubny last minute w Krakowie pobiera zazwyczaj od <strong>3 000 do 6 000 zł</strong> za pełny reportaż ślubny. Cena zależy od wybranego pakietu, liczby godzin i zakresu usług. Rezerwacja na krótki termin nie oznacza wyższej stawki — sprawdzamy po prostu dostępność terminu." },
-  { question: "Jak szybko można zarezerwować fotografa?", answer: "Przyjmujemy rezerwacje do <strong>4 miesięcy</strong> przed planowanym ślubem. Wystarczy wypełnić formularz kontaktowy lub zadzwonić — sprawdzamy dostępność i potwierdzamy termin w ciągu 24 godzin." },
-  { question: "Czy jakość zdjęć last minute jest taka sama?", answer: "Tak, jakość zdjęć nie zależy od terminu rezerwacji. Każdy reportaż ślubny realizujemy z pełnym zaangażowaniem, profesjonalnym sprzętem i dokładnym <strong>retuszem wszystkich zdjęć</strong>." },
-  { question: "Na jakim terenie realizujecie śluby?", answer: "Śluby fotografujemy głównie na terenie <strong>Krakowa</strong>, <strong>Warszawy</strong>, <strong>Katowic</strong> oraz całej <strong>Polski</strong>. Dojeżdżamy do dowolnego miejsca — zarówno w kraju, jak i za granicą." },
+  { question: "Ile kosztuje fotograf ślubny last minute?", answer: "Fotograf ślubny last minute w Krakowie pobiera zazwyczaj od <strong>3 000 do 6 000 zł</strong> za pełny reportaż ślubny. Cena zależy od wybranego pakietu, liczby godzin i zakresu usług. Rezerwacja na krótki termin nie podnosi stawki." },
+  { question: "Jak szybko można zarezerwować fotografa?", answer: "Rezerwujesz termin na <strong>najbliższe 4 miesiące</strong>. Wystarczy wypełnić formularz kontaktowy lub zadzwonić. Sprawdzamy dostępność i potwierdzamy termin w ciągu 24 godzin." },
+  { question: "Czy jakość zdjęć last minute jest taka sama?", answer: "Tak. Niezależnie od daty rezerwacji fotografujemy tym samym sprzętem i <strong>retuszujemy wszystkie zdjęcia</strong>." },
+  { question: "Na jakim terenie realizujecie śluby?", answer: "Głównie w <strong>Krakowie</strong>, <strong>Warszawie</strong> i <strong>Katowicach</strong>, ale dojeżdżamy w całej <strong>Polsce</strong> i za granicę." },
 ];
 
 const faqSchemaItems = faqData.map(q => ({ name: q.question, acceptedAnswer: { text: q.answer } }));
@@ -68,7 +68,7 @@ const metadata = {
     </Fragment>
 
     <Fragment slot="subtitle">
-      Rezerwacje dostępne do 4 miesięcy wprzód — idealne rozwiązanie dla par, które planują ślub na krótki termin. <strong>Profesjonalna fotografia ślubna</strong> bez długiego oczekiwania.
+      Bierzecie ślub w ciągu najbliższych 4 miesięcy i nie macie jeszcze fotografa? Sprawdźcie nasze wolne terminy.
     </Fragment>
   </Hero>
 
@@ -76,13 +76,13 @@ const metadata = {
     <div class="container px-4 mx-auto">
       <h2 class="text-3xl font-bold text-gray-900 dark:text-white mb-6 text-center">Fotograf ślubny last minute w Krakowie</h2>
       <p class="text-gray-600 dark:text-gray-400 text-lg leading-relaxed max-w-3xl mx-auto mb-6 text-center">
-        Szukasz <strong>fotografa ślubnego last minute w Krakowie</strong>? Przyjmujemy rezerwacje nawet do <strong>4 miesięcy przed ślubem</strong>. Niezależnie od tego, czy planujecie intimate ceremonią czy duże wesele — mamy wolne terminy na krótki termin. Profesjonalny <strong>reportaż ślubny</strong>, <strong>sesja plenerowa</strong> i <strong>sesja przedślubna</strong> — wszystko w ramach elastycznych pakietów.
+        Robimy <strong>reportaż ślubny</strong>, <strong>sesję plenerową</strong> i <strong>sesję przedślubną</strong>, na kameralnych ceremoniach i dużych weselach. Rezerwujecie u nas termin na <strong>najbliższe 4 miesiące</strong>.
       </p>
       <p class="text-gray-600 dark:text-gray-400 text-lg leading-relaxed max-w-3xl mx-auto mb-6 text-center">
-        Krótki termin rezerwacji nie oznacza kompromisów w jakości. Każdy ślub dokumentujemy z pełnym profesjonalizmem — od przygotowań, przez ceremonię, aż po ostatnie tańce na parkiecie. <strong>Retuszujemy wszystkie zdjęcia</strong> i dostarczamy je w pełnej rozdzielczości.
+        Jesteśmy z Wami od przygotowań do ostatnich tańców. <strong>Retuszujemy wszystkie zdjęcia</strong> i oddajemy je w pełnej rozdzielczości.
       </p>
       <p class="text-gray-600 dark:text-gray-400 text-lg leading-relaxed max-w-3xl mx-auto text-center">
-        Realizujemy śluby głównie na terenie <strong>Krakowa</strong>, <strong>Warszawy</strong>, <strong>Katowic</strong> i całej <strong>Polski</strong>. Sprawdź dostępne terminy — wypełnij formularz lub zadzwoń!
+        Pracujemy głównie w <strong>Krakowie</strong>, <strong>Warszawie</strong> i <strong>Katowicach</strong>, a dojeżdżamy w całej <strong>Polsce</strong>.
       </p>
     </div>
   </section>
@@ -102,7 +102,7 @@ const metadata = {
               </div>
               <div>
                 <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-1">Rezerwacja do 4 miesięcy wprzód</h3>
-                <p class="text-gray-600 dark:text-gray-400">Maksymalnie 4 miesiące przed planowanym ślubem – dowolna data, jeśli jest jeszcze wolna.</p>
+                <p class="text-gray-600 dark:text-gray-400">Możecie wybrać dowolną wolną datę w ciągu najbliższych 4 miesięcy.</p>
               </div>
             </div>
             
@@ -114,7 +114,7 @@ const metadata = {
               </div>
               <div>
                 <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-1">Elastyczne terminy</h3>
-                <p class="text-gray-600 dark:text-gray-400">Krótki czas na organizację? Nie ma problemu – dostosujemy się do Twojego harmonogramu.</p>
+                <p class="text-gray-600 dark:text-gray-400">Dopasujemy się do Waszego harmonogramu.</p>
               </div>
             </div>
             
@@ -126,7 +126,7 @@ const metadata = {
               </div>
               <div>
                 <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-1">Pełna dokumentacja</h3>
-                <p class="text-gray-600 dark:text-gray-400">Od przygotowań po wesele – każdy ważny moment zostanie uwieczniony w pełnej rozdzielczości.</p>
+                <p class="text-gray-600 dark:text-gray-400">Fotografujemy przygotowania, ceremonię i wesele. Zdjęcia dostajecie w pełnej rozdzielczości.</p>
               </div>
             </div>
           </div>
@@ -139,38 +139,38 @@ const metadata = {
   <!-- Services Details -->
   <section class="py-16 bg-gray-50 dark:bg-gray-800">
     <div class="container px-4 mx-auto">
-      <h2 class="text-3xl font-bold text-gray-900 dark:text-white mb-12 text-center">W co wliczone?</h2>
+      <h2 class="text-3xl font-bold text-gray-900 dark:text-white mb-12 text-center">Co obejmuje oferta?</h2>
       
       <Features
         items={[
           {
             title: 'Reportaż ślubny',
-            description: 'Pełna dokumentacja ceremonii ślubnej i przyjęcia weselnego w stylu reportażowym, nawet na krótki termin.',
+            description: 'Zdjęcia z ceremonii i wesela w stylu reportażowym.',
             icon: 'tabler:heart-handshake',
           },
           {
             title: 'Sesja przedślubna',
-            description: 'Romantyczna sesja narzeczeńska w plenerze lub studio – jeśli termin pozwala na dodatkowe spotkanie.',
+            description: 'Sesja narzeczeńska w plenerze lub studiu, jeśli zdążymy spotkać się przed ślubem.',
             icon: 'tabler:flower',
           },
           {
             title: 'Sesja plenerowa',
-            description: 'Artystyczna sesja plenerowa dla Młodej Pary w pięknych sceneriach, możliwa w ramach większości pakietów.',
+            description: 'Zdjęcia Pary Młodej w plenerze, w ramach większości pakietów.',
             icon: 'tabler:sun',
           },
           {
             title: 'Przygotowania',
-            description: 'Fotografowanie przygotowań Panny Młodej i Pana Młodego – każdy detal ma znaczenie.',
+            description: 'Zdjęcia Panny Młodej i Pana Młodego przed ceremonią.',
             icon: 'tabler:sparkles',
           },
           {
             title: 'Sesja rodzinna',
-            description: 'Zdjęcia rodzinne i grupowe z bliskimi podczas wesela – wspólne wspomnienia na zawsze.',
+            description: 'Zdjęcia rodzinne i grupowe podczas wesela.',
             icon: 'tabler:users',
           },
           {
             title: 'Teledysk ślubny',
-            description: 'Profesjonalny teledysk z najpiękniejszych chwil Waszego ślubu – dodatek do każdego pakietu.',
+            description: 'Film z Waszego ślubu, dodatek do każdego pakietu.',
             icon: 'tabler:video',
           },
         ]}
@@ -197,7 +197,7 @@ const metadata = {
             <span class="text-xl font-bold text-pink-600 dark:text-pink-400">2</span>
           </div>
           <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-2">Umowa</h3>
-          <p class="text-gray-600 dark:text-gray-400">Szybkie potwierdzenie rezerwacji i podpisanie umowy z wybranym pakietem.</p>
+          <p class="text-gray-600 dark:text-gray-400">Potwierdzamy rezerwację i podpisujemy umowę na wybrany pakiet.</p>
         </div>
         
         <div class="text-center">
@@ -205,7 +205,7 @@ const metadata = {
             <span class="text-xl font-bold text-pink-600 dark:text-pink-400">3</span>
           </div>
           <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-2">Ceremonia</h3>
-          <p class="text-gray-600 dark:text-gray-400">Uwieczniamy przysięgę, emocje i wzruszenia podczas ceremonii ślubnej.</p>
+          <p class="text-gray-600 dark:text-gray-400">Fotografujemy przysięgę, emocje i wzruszenia.</p>
         </div>
         
         <div class="text-center">
@@ -213,7 +213,7 @@ const metadata = {
             <span class="text-xl font-bold text-pink-600 dark:text-pink-400">4</span>
           </div>
           <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-2">Gotowe zdjęcia</h3>
-          <p class="text-gray-600 dark:text-gray-400">Otrzymujesz wyjątkowe zdjęcia ślubne po obróbce w dogodnym terminie.</p>
+          <p class="text-gray-600 dark:text-gray-400">Dostajecie zdjęcia po obróbce w ustalonym terminie.</p>
         </div>
       </div>
     </div>
@@ -230,7 +230,7 @@ const metadata = {
       <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-4xl mx-auto">
         <a href="/oferta/fotograf-eventowy-krakow" class="group block bg-gray-50 dark:bg-gray-800 rounded-lg p-6 border border-gray-200 dark:border-gray-700 hover:border-blue-500 dark:hover:border-blue-400 transition-colors">
           <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-2 group-hover:text-blue-600 dark:group-hover:text-blue-400">Fotograf eventowy Kraków</h3>
-          <p class="text-gray-600 dark:text-gray-400 text-sm">Profesjonalna fotografia z eventów firmowych i integracyjnych.</p>
+          <p class="text-gray-600 dark:text-gray-400 text-sm">Zdjęcia z eventów firmowych i integracji.</p>
         </a>
         <a href="/oferta/video-eventowe" class="group block bg-gray-50 dark:bg-gray-800 rounded-lg p-6 border border-gray-200 dark:border-gray-700 hover:border-blue-500 dark:hover:border-blue-400 transition-colors">
           <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-2 group-hover:text-blue-600 dark:group-hover:text-blue-400">Wideo eventowe</h3>

@@ -12,8 +12,8 @@ import { createOfferPageGraph, siteUrl } from '~/utils/schema';
 
 const faqData = [
   { question: "Ile kosztuje fotograf na koncert?", answer: "Ceny fotografa na koncert w Krakowie zależą od długości wydarzenia, liczby fotografów oraz zakresu usług. Dla reportażu eventowego najczęściej wynoszą od <strong>250 do 500 zł za godzinę</strong>, co obejmuje obróbkę zdjęć i dostawę materiałów." },
-  { question: "Jak przygotować klub do sesji zdjęciowej podczas koncertu?", answer: "Zabezpieczcie przede wszystkim dostęp do głównej sceny — to najważniejsza rzecz, o którą prosimy organizatorów. Nic nie musisz dodatkowo przygotowywać: my przyjeżdżamy z własnym sprzętem (aparatami Full Frame, jasnymi obiektywami f/1.4 i lampami reporterskimi) i dostosowujemy się do warunków oświetleniowych typowych dla klubów. Jeśli planujesz również zdjęcia za kulisami, wystarczy oznajmić, że potrzebujesz dostępu do strefy backstage. Po imprezie dostarczamy gotowe, obrobione zdjęcia w ciągu 24–48 godzin." },
-  { question: "Ile kosztuje fotograf eventowy?", answer: "Fotograf eventowy w Krakowie pobiera zazwyczaj od <strong>200 do 600 zł za godzinę</strong>. Stawka dzienna (day rate) dla wydarzeń trwających 8–10 godzin może wynosić od 2 000 do 5 000 zł, w zależności od doświadczenia i zakresu usług." },
+  { question: "Jak przygotować klub do sesji zdjęciowej podczas koncertu?", answer: "Zapewnij nam dostęp do głównej sceny, to najważniejsze. Przywozimy własny sprzęt: pełnoklatkowe aparaty, obiektywy f/1.4 i lampy reporterskie. Jeśli chcesz też zdjęć zza kulis, daj nam znać, że potrzebujemy wejścia na backstage. Gotowe, obrobione zdjęcia oddajemy standardowo w <strong>5–7 dni</strong>. Jeśli chcesz publikować je jeszcze w trakcie koncertu, zamów <a href='/oferta/zdjecia-live' class='text-blue-600 dark:text-blue-400 hover:underline'>zdjęcia live</a>." },
+  { question: "Ile kosztuje fotograf eventowy?", answer: "Fotograf eventowy w Krakowie pobiera zazwyczaj od <strong>200 do 600 zł za godzinę</strong>. Stawka dzienna (day rate) dla wydarzeń trwających 8–10 godzin wynosi <strong>od 2 000 zł</strong>, w zależności od doświadczenia i zakresu usług." },
 ];
 
 const faqSchemaItems = faqData.map(q => ({ name: q.question, acceptedAnswer: { text: q.answer } }));
@@ -32,7 +32,7 @@ const schema = createOfferPageGraph({
 
 const metadata = {
   title: 'Fotografia Koncertowa i Klubowa w Krakowie — Profesjonalne Zdjęcia z Koncertów | ImprezowyFotograf',
-  description: 'Profesjonalna fotografia koncertowa i klubowa w Krakowie. Sprzęt Full Frame, jasne obiektywy f/1.4, obróbka w cenie, dostawa nawet w 24h. Sprawdź ofertę!',
+  description: 'Profesjonalna fotografia koncertowa i klubowa w Krakowie. Sprzęt Full Frame, jasne obiektywy f/1.4, obróbka w cenie, zdjęcia w 5–7 dni albo live. Sprawdź ofertę!',
   canonical: 'https://imprezowyfotograf.pl/oferta/fotograf-klubowy-koncertowy-krakow',
   openGraph: {
     url: 'https://imprezowyfotograf.pl/oferta/fotograf-klubowy-koncertowy-krakow',
@@ -79,7 +79,7 @@ const metadata = {
     </Fragment>
 
     <Fragment slot="subtitle">
-      Profesjonalna fotografia koncertowa i klubowa w Krakowie — dynamiczne zdjęcia z koncertów, festiwali i imprez muzycznych, dostarczane nawet w 24h.
+      Zdjęcia z koncertów, festiwali i imprez klubowych w Krakowie. Oddajemy je w 5–7 dni albo w czasie rzeczywistym, jako <a href="/oferta/zdjecia-live" class="text-blue-600 dark:text-blue-400 hover:underline">zdjęcia live</a>.
     </Fragment>
   </Hero>
 
@@ -88,13 +88,13 @@ const metadata = {
     <div class="container px-4 mx-auto">
       <h2 class="text-3xl font-bold text-gray-900 dark:text-white mb-6 text-center">Fotografia koncertowa i klubowa w Krakowie</h2>
       <p class="text-gray-600 dark:text-gray-400 text-lg leading-relaxed max-w-3xl mx-auto mb-6 text-center">
-        Jeśli szukasz <strong>fotografa na koncert Kraków</strong>, który uchwyci całą energię występów na żywo, jesteś w dobrym miejscu. Specjalizujemy się w <strong>fotografii koncertowej w Krakowie</strong> — zarówno podczas małych klubowych spotkań muzycznych, jak i podczas dużych imprez festiwalowych. Nasza praca to dynamiczne zdjęcia z wydarzeń muzycznych, które oddają emocje artystów oraz atmosferę publiczności.
+        Fotografujemy <strong>koncerty w Krakowie</strong>, od małych klubów po duże festiwale. Pokazujemy i scenę, i publiczność.
       </p>
       <p class="text-gray-600 dark:text-gray-400 text-lg leading-relaxed max-w-3xl mx-auto mb-6 text-center">
-        Jako <strong>fotograf klubowy Kraków</strong> pracujemy w trudnych warunkach oświetleniowych typowych dla scen muzycznych. Służymy doświadczeniem i odpowiednim sprzętem: profesjonalne aparaty Full Frame oraz jasne obiektywy f/1.4–2.8, które pozwalają na uchwycenie nawet najsłabszych punktów świetlnych podczas występu.
+        Przywozimy pełnoklatkowe aparaty i obiektywy f/1.4–2.8, więc radzimy sobie w ciemnych klubach.
       </p>
       <p class="text-gray-600 dark:text-gray-400 text-lg leading-relaxed max-w-3xl mx-auto text-center">
-        Wykonujemy również <strong>fotografię z festiwali w Krakowie</strong> i w całej Polsce — od kilkunastogodzinnych reportaży po sesje zdjęciowe z zespołami i solistami przed lub po występie. Jeśli potrzebujesz <strong>reportażu z wydarzeń muzycznych w Krakowie</strong> — zapraszamy do kontaktu. Najpierw omawiamy wszystkie szczegóły podczas bezpłatnej konsultacji.
+        Na <strong>festiwalach</strong> w Krakowie i całej Polsce robimy reportaże, także kilkunastogodzinne, oraz sesje z zespołami i solistami przed występem lub po nim. Szczegóły omawiamy na bezpłatnej konsultacji.
       </p>
     </div>
   </section>
@@ -114,7 +114,7 @@ const metadata = {
               </div>
               <div>
                 <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-1">Doświadczenie klubowe</h3>
-                <p class="text-gray-600 dark:text-gray-400">Wieloletnie doświadczenie w fotografii klubowej i koncertowej w trudnych warunkach oświetleniowych.</p>
+                <p class="text-gray-600 dark:text-gray-400">Od lat fotografujemy w klubach i na koncertach, w trudnym świetle.</p>
               </div>
             </div>
             
@@ -126,7 +126,7 @@ const metadata = {
               </div>
               <div>
                 <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-1">Dynamiczne kadry</h3>
-                <p class="text-gray-600 dark:text-gray-400">Uchwycenie ruchu, energii i emocji koncertu w dynamicznych, artystycznych kadrach.</p>
+                <p class="text-gray-600 dark:text-gray-400">Zatrzymujemy w kadrze ruch na scenie i pod sceną.</p>
               </div>
             </div>
             
@@ -137,8 +137,8 @@ const metadata = {
                 </svg>
               </div>
               <div>
-                <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-1">Szybka realizacja</h3>
-                <p class="text-gray-600 dark:text-gray-400">Zdjęcia z koncertu gotowe w ciągu 24-48 godzin dla mediów i promocji.</p>
+                <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-1">Termin oddania zdjęć</h3>
+                <p class="text-gray-600 dark:text-gray-400">Standardowo 5–7 dni. Potrzebujesz zdjęć w trakcie koncertu? Zamów <a href="/oferta/zdjecia-live" class="text-blue-600 dark:text-blue-400 hover:underline">zdjęcia live</a>.</p>
               </div>
             </div>
           </div>
@@ -165,27 +165,27 @@ const metadata = {
         items={[
           {
             title: 'Koncerty live',
-            description: 'Profesjonalna dokumentacja koncertów od małych klubów po duże festiwale.',
+            description: 'Reportaż z koncertu w małym klubie albo na dużej scenie.',
             icon: 'tabler:music',
           },
           {
             title: 'Imprezy klubowe',
-            description: 'Fotografia z wydarzeń klubowych, house parties i eventów muzycznych.',
+            description: 'Zdjęcia z klubów, house parties i eventów muzycznych.',
             icon: 'tabler:brand-telegram',
           },
           {
             title: 'Festiwale',
-            description: 'Kompleksowa obsługa fotograficzna festiwali muzycznych.',
+            description: 'Reportaże z festiwali muzycznych, także wielogodzinnych.',
             icon: 'tabler:campfire',
           },
           {
             title: 'Zdjęcia za kulisami',
-            description: 'Wyjątkowe ujęcia z backstage przed koncertem i podczas przygotowań.',
+            description: 'Backstage przed koncertem i w trakcie przygotowań.',
             icon: 'tabler:camera-off',
           },
           {
             title: 'Portrety artystów',
-            description: 'Profesjonalne portrety muzyków i zespołów przed występem.',
+            description: 'Portrety muzyków i zespołów przed występem.',
             icon: 'tabler:user-circle',
           },
           {
@@ -211,7 +211,7 @@ const metadata = {
             </svg>
           </div>
           <h3 class="text-xl font-semibold text-gray-900 dark:text-white mb-2">Aparaty</h3>
-          <p class="text-gray-600 dark:text-gray-400">Profesjonalne lustrzanki Full Frame do fotografii w trudnych warunkach.</p>
+          <p class="text-gray-600 dark:text-gray-400">Pełnoklatkowe lustrzanki, które dają radę w słabym świetle.</p>
         </div>
         
         <div class="text-center">
@@ -221,7 +221,7 @@ const metadata = {
             </svg>
           </div>
           <h3 class="text-xl font-semibold text-gray-900 dark:text-white mb-2">Obiektywy</h3>
-          <p class="text-gray-600 dark:text-gray-400">Jasne obiektywy f/1.4-2.8 idealne na koncerty i klubowe warunki.</p>
+          <p class="text-gray-600 dark:text-gray-400">Jasne szkła f/1.4-2.8 na koncerty i do klubów.</p>
         </div>
         
         <div class="text-center">
@@ -231,7 +231,7 @@ const metadata = {
             </svg>
           </div>
           <h3 class="text-xl font-semibold text-gray-900 dark:text-white mb-2">Oświetlenie</h3>
-          <p class="text-gray-600 dark:text-gray-400">Profesjonalne lampy reporterskie i studyjne do doskonałego oświetlenia.</p>
+          <p class="text-gray-600 dark:text-gray-400">Lampy reporterskie i studyjne.</p>
         </div>
       </div>
     </div>
@@ -256,7 +256,7 @@ const metadata = {
             <span class="text-xl font-bold text-purple-600 dark:text-purple-400">2</span>
           </div>
           <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-2">Przygotowanie</h3>
-          <p class="text-gray-600 dark:text-gray-400">Sprzęt gotowy przed rozpoczęciem wydarzenia.</p>
+          <p class="text-gray-600 dark:text-gray-400">Rozkładamy sprzęt przed rozpoczęciem wydarzenia.</p>
         </div>
         
         <div class="text-center">
@@ -264,7 +264,7 @@ const metadata = {
             <span class="text-xl font-bold text-purple-600 dark:text-purple-400">3</span>
           </div>
           <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-2">Dokumentacja</h3>
-          <p class="text-gray-600 dark:text-gray-400">Profesjonalna fotografia podczas całego wydarzenia.</p>
+          <p class="text-gray-600 dark:text-gray-400">Fotografujemy przez całe wydarzenie.</p>
         </div>
         
         <div class="text-center">
@@ -272,7 +272,7 @@ const metadata = {
             <span class="text-xl font-bold text-purple-600 dark:text-purple-400">4</span>
           </div>
           <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-2">Postprodukcja</h3>
-          <p class="text-gray-600 dark:text-gray-400">Szybka obróbka i dostarczenie materiałów.</p>
+          <p class="text-gray-600 dark:text-gray-400">Obrabiamy zdjęcia i wysyłamy Ci gotowy materiał.</p>
         </div>
       </div>
     </div>

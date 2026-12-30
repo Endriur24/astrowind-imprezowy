@@ -8,9 +8,9 @@ import { createOfferPageGraph, siteUrl } from '~/utils/schema';
 import videoEventoweCover from '~/assets/images/covers/video_eventowe_cover.jpg';
 
 const faqData = [
-  { question: "Ile kosztuje teledysk z eventu?", answer: "Koszt teledysku z eventu zależy od <strong>długości materiału</strong>, liczby kamer, godzin nagrania i zakresu postprodukcji. Każdy projekt wyceniamy indywidualnie — zapraszamy do kontaktu po darmową wycenę." },
+  { question: "Ile kosztuje teledysk z eventu?", answer: "Cena zależy od <strong>długości materiału</strong>, liczby kamer, godzin nagrania i zakresu postprodukcji. Każdy projekt wyceniamy osobno, a wycena jest darmowa." },
   { question: "Jakie formy wideo eventowego oferujecie?", answer: "Oferujemy <strong>teledyski z eventów</strong>, <strong>spoty promocyjne</strong>, nagrania wykładów i prelekcji, filmy instruktażowe, kursy edukacyjne, podcasty wideo, <strong>filmy z drona</strong>, materiały reklamowe i wizerunkowe, case study oraz inne formy filmowe." },
-  { question: "Czy montujecie również materiały?", answer: "Tak! Nie tylko nagrywamy, ale również <strong>montujemy materiały wideo</strong>. Oferujemy pełną postprodukcję — od montażu, przez kolorystykę, po lektora i grafiki. Możemy również pracować na materiałach stockowych dostarczonych przez klienta." },
+  { question: "Czy montujecie również materiały?", answer: "Tak. Robimy <strong>montaż</strong>, kolorystykę, lektora i grafiki. Możemy też pracować na materiałach stockowych, które nam przekażesz." },
 ];
 
 const faqSchemaItems = faqData.map(q => ({ name: q.question, acceptedAnswer: { text: q.answer } }));
@@ -69,21 +69,15 @@ const metadata = {
       Wideo Eventowe
     </Fragment>
     <Fragment slot="subtitle">
-      <strong>Teledyski, spoty promocyjne i relacje wideo z eventów</strong> w Krakowie i całej Polsce. Kompleksowa produkcja — od nagrania po montaż.
+      <strong>Teledyski, spoty promocyjne i relacje wideo z eventów</strong> w Krakowie i całej Polsce. Nagrywamy i montujemy.
     </Fragment>
   </Hero>
 
   <section class="py-16 bg-gray-50 dark:bg-gray-800">
     <div class="container px-4 mx-auto">
       <h2 class="text-3xl font-bold text-gray-900 dark:text-white mb-6 text-center">Wideo eventowe w Krakowie</h2>
-      <p class="text-gray-600 dark:text-gray-400 text-lg leading-relaxed max-w-3xl mx-auto mb-6 text-center">
-        Szukasz <strong>wideo eventowego w Krakowie</strong>? Oferujemy kompleksową produkcję filmową z wydarzeń — od <strong>teledysków z eventów</strong>, przez <strong>spoty promocyjne</strong>, aż po <strong>nagrania wykładów</strong> i <strong>filmy z drona</strong>. Każdy projekt realizujemy indywidualnie, dopasowując formę do potrzeb klienta.
-      </p>
-      <p class="text-gray-600 dark:text-gray-400 text-lg leading-relaxed max-w-3xl mx-auto mb-6 text-center">
-        Nasze <strong>wideo z eventów</strong> to nie tylko proste nagranie — to storytelling. Opowiadamy historie, relacjonujemy przebieg zdarzeń i tworzymy materiały, które angażują odbiorców. Oferujemy pełną <strong>postprodukcję</strong>: montaż, kolorystykę, lektora i grafiki.
-      </p>
       <p class="text-gray-600 dark:text-gray-400 text-lg leading-relaxed max-w-3xl mx-auto text-center">
-        W zakresie wideo pracujemy głównie w <strong>południowej Polsce</strong>, ale dojeżdżamy na terenie <strong>całego kraju</strong> — i za granicę, jeśli trzeba.
+        Nagrywamy wydarzenie i montujemy z niego film: <strong>teledysk z eventu</strong>, <strong>spot promocyjny</strong> albo relację. Rejestrujemy też wykłady. Pracujemy głównie w <strong>południowej Polsce</strong>, a jeśli trzeba, dojeżdżamy dalej, również za granicę.
       </p>
     </div>
   </section>
@@ -91,12 +85,11 @@ const metadata = {
   <section class="py-16 bg-white dark:bg-gray-900">
     <div class="container px-4 mx-auto">
       <div class="prose prose-lg dark:prose-invert max-w-none">
-        <h2>Opowiadamy historie.</h2>
-        <p>Uwielbiamy relacjonować przebieg zdarzeń, opowiadać historie i zapisywać wspomnienia. Do reportaży fotograficznych, z punktu widzenia storytellingu, podchodzi się w zupełnie inny sposób niż do relacji wideo. Obie te formy realizują również różne potrzeby klientów i wzajemnie się uzupełniają. Z tego powodu w naszej ofercie obok standardowych reportaży fotograficznych musiało znaleźć się miejsce również na odpowiedniki wideo.</p>
-        <p>Jednak reportaże to nie wszystko. Oprócz standardowych relacji eventowych oferujemy również produkcję innych form filmowych, m.in.: <strong>teledysków</strong>, <strong>filmów i spotów promocyjnych</strong>, <strong>nagrań wywiadów i wypowiedzi</strong> (setek), <strong>filmów instruktażowych</strong>, <strong>kursów edukacyjnych</strong>, <strong>podcastów wideo</strong> (i lub audio), <strong>filmów z drona</strong>, <strong>materiałów reklamowych</strong>, <strong>wizerunkowych</strong>, <strong>case study</strong> i innych.</p>
-        <p>Nie tylko nagrywamy, ale również <strong>montujemy</strong> — jeśli zachodzi taka potrzeba nurkujemy w oceanie materiałów stock i tworzymy wideo zgodnie z wytycznymi przekazanymi przez klienta. Nagrywamy i post produkujemy również <strong>audio lektorskie</strong>.</p>
-        <p>W zakresie wideo pracujemy głównie w południowej części Polski, ale jeśli tego trzeba — dojeżdżamy, gdzie trzeba — niezależnie od tego, czy w kraju, czy za granicą.</p>
-        <p>Ze względu na bardzo duże zróżnicowanie w projektach wideo — do tej pory nie zdarzyło nam się realizować dwóch takich samych — każde zapytanie analizujemy indywidualnie na podstawie wytycznych przesłanych przez klienta. Zachęcamy do kontaktu przez formularz lub telefonicznie.</p>
+        <h2>Jakie filmy nagrywamy?</h2>
+        <p>Oprócz relacji z eventów robimy <strong>filmy instruktażowe</strong>, <strong>kursy edukacyjne</strong>, <strong>podcasty</strong> wideo i audio, wywiady i wypowiedzi (setki) oraz <strong>filmy z drona</strong>. Nagrywamy też materiały reklamowe, wizerunkowe i case study.</p>
+        <p>Film możesz połączyć z reportażem fotograficznym. Dobrze się uzupełniają, bo na wideo zostaje też ruch, muzyka i to, co mówią goście.</p>
+        <p><strong>Montujemy</strong> własne nagrania i materiały stockowe, według Twoich wytycznych. Robimy kolorystykę, grafiki i <strong>audio lektorskie</strong>.</p>
+        <p>Nie zdarzyły nam się jeszcze dwa takie same projekty wideo, dlatego każdy wyceniamy osobno. Napisz przez formularz albo zadzwoń i powiedz, co chcesz nagrać.</p>
       </div>
     </div>
   </section>
@@ -116,11 +109,11 @@ const metadata = {
         </a>
         <a href="/oferta/zdjecia-live" class="group block bg-gray-50 dark:bg-gray-800 rounded-lg p-6 border border-gray-200 dark:border-gray-700 hover:border-blue-500 dark:hover:border-blue-400 transition-colors">
           <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-2 group-hover:text-blue-600 dark:group-hover:text-blue-400">Zdjęcia live</h3>
-          <p class="text-gray-600 dark:text-gray-400 text-sm">Zdjęcia w czasie rzeczywistym — idealne do social media.</p>
+          <p class="text-gray-600 dark:text-gray-400 text-sm">Zdjęcia na social media jeszcze w trakcie imprezy.</p>
         </a>
         <a href="/oferta/fotograf-na-konferencje-krakow" class="group block bg-gray-50 dark:bg-gray-800 rounded-lg p-6 border border-gray-200 dark:border-gray-700 hover:border-blue-500 dark:hover:border-blue-400 transition-colors">
           <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-2 group-hover:text-blue-600 dark:group-hover:text-blue-400">Fotograf na konferencję</h3>
-          <p class="text-gray-600 dark:text-gray-400 text-sm">Profesjonalna dokumentacja konferencji i kongresów.</p>
+          <p class="text-gray-600 dark:text-gray-400 text-sm">Zdjęcia z konferencji i kongresów.</p>
         </a>
       </div>
     </div>

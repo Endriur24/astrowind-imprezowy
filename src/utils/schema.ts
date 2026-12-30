@@ -326,7 +326,7 @@ export function createHomePageSchema(): JsonLd {
     createWebPageSchema({
       name: "Fotograf Imprezowy Kraków — Usługi Fotograficzne i Wideo na Eventy",
       url: `${siteUrl}/oferta`,
-      description: "Profesjonalny fotograf imprezowy w Krakowie. Zdjęcia na studniówki, konferencje, imprezy klubowe, eventy firmowe, urodziny i wiele więcej. Retusz w cenie, dostawa 24-72h.",
+      description: "Profesjonalny fotograf imprezowy w Krakowie. Zdjęcia na studniówki, konferencje, imprezy klubowe, eventy firmowe, urodziny i wiele więcej. Retusz w cenie, zdjęcia w 5–7 dni.",
       primaryImageOfPage: `${siteUrl}${business.image}`,
       about: { "@id": `${siteUrl}/#organization` },
       mainEntity: { "@id": `${siteUrl}/#offercatalog` },
